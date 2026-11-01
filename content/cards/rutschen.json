@@ -1,0 +1,32 @@
+{
+  "lemma": "rutschen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "rutscht",
+    "praeteritum": "rutschte",
+    "perfekt": "ist gerutscht"
+  },
+  "separable": false,
+  "rektion": "(irgendwohin) rutschen: die Rutsche hinunter, in den Sand, vom Stuhl; jdm. rutscht etw. (die Brille rutscht ihm von der Nase)",
+  "meaning_en": "to slide, to slip",
+  "definition_de": "über eine glatte Fläche gleiten (die Rutsche hinunterrutschen, auf dem Eis rutschen); sich ungewollt verschieben (Die Hose / Die Brille rutscht.). Ein plötzliches Hinfallen auf Glätte heißt 'ausrutschen'.",
+  "example_de": "Lachend ist der kleine Junge die lange Rutsche hinunter direkt in den Sand gerutscht.",
+  "example_en": "Laughing, the little boy slid down the long slide straight into the sand.",
+  "visual_idea": "Collocation 'die Rutsche hinunterrutschen': a laughing boy halfway down a long playground slide, arms up, just above the sandpit. The slide itself is the word, and the sentence shows Perfekt with 'sein' plus a direction. Rejected: 'auf dem Eis rutschen' (a falling person reads as ausrutschen/hinfallen) and 'die Brille rutscht von der Nase' (small detail, hard to draw clearly).",
+  "contrast_with": [
+    "ausrutschen",
+    "gleiten",
+    "fallen"
+  ],
+  "image_prompt": "a laughing boy about six years old in a yellow t-shirt and blue shorts slides down a long shiny metal playground slide, he sits upright halfway down with both arms raised high, face and front clearly visible toward the camera, the end of the slide leads straight into a sandpit, green trees of a German park behind, sunny afternoon, side view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a laughing boy in a yellow t-shirt sits at the top of a long metal playground slide, pushes off and slides all the way down with his arms raised, landing in the sandpit at the bottom; static side view",
+  "tags": [
+    "Kinder",
+    "Spielplatz",
+    "die Rutsche hinunterrutschen",
+    "Bewegung"
+  ]
+}

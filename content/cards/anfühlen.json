@@ -1,0 +1,32 @@
+{
+  "lemma": "anfühlen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "fühlt sich an",
+    "praeteritum": "fühlte sich an",
+    "perfekt": "hat sich angefühlt"
+  },
+  "separable": true,
+  "rektion": "sich + Adjektiv + anfühlen (weich, rau, kalt); sich anfühlen wie / als ob …",
+  "meaning_en": "to feel (soft, rough, cold …) to the touch; to feel like",
+  "definition_de": "beim Berühren einen bestimmten Eindruck machen (Das Fell fühlt sich weich an.); übertragen: einen Eindruck oder ein Gefühl auslösen (Es fühlt sich an wie Urlaub. Das fühlt sich richtig an.). Nicht zu verwechseln mit 'fühlen' (etwas spüren).",
+  "example_de": "Das Fell des kleinen Lamms fühlt sich so weich an, dass meine Tochter es umarmt.",
+  "example_en": "The little lamb's wool feels so soft that my daughter hugs it.",
+  "visual_idea": "Collocation 'etwas fühlt sich weich an': a girl presses her cheek and both hands into the thick fluffy wool of a lamb, eyes closed in bliss. Her face shows the sensation of softness, the lamb's wool is the 'it'. Rejected: 'Es fühlt sich an wie Urlaub' (abstract, reads as Urlaub machen) and 'der Stoff fühlt sich rau an' (fingers on fabric is a small hand detail).",
+  "contrast_with": [
+    "fühlen",
+    "berühren",
+    "streicheln"
+  ],
+  "image_prompt": "a girl about seven years old kneels in the green grass of a farm meadow and hugs a small white lamb, her cheek and both hands sink deep into its thick fluffy curly wool, her eyes are closed and she smiles blissfully, the lamb stands calmly, a wooden fence and a few sheep in the soft background, warm golden afternoon light, close shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a girl kneels in a meadow next to a small white lamb, slowly strokes its thick wool, then closes her eyes, smiles and presses her cheek into the soft fleece; static close shot",
+  "tags": [
+    "Tiere",
+    "Sinne",
+    "sich weich anfühlen",
+    "Bauernhof"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "lemma": "stehen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "steht",
+    "praeteritum": "stand",
+    "perfekt": "hat gestanden (südd./österr.: ist gestanden)"
+  },
+  "separable": false,
+  "rektion": "(bei jdm. / für jdn.) an erster Stelle stehen = das Wichtigste sein",
+  "meaning_en": "to stand; an erster Stelle stehen: to come first, to be the top priority",
+  "definition_de": "aufrecht auf den Füßen sein; in der Wendung 'an erster Stelle stehen': für jemanden das Wichtigste sein (Für sie steht die Familie an erster Stelle.); auch wörtlich: als Erster in einer Reihe oder Liste stehen.",
+  "example_de": "Bei meinen Eltern standen die zwei Hunde immer an erster Stelle, sogar auf dem Sofa.",
+  "example_en": "At my parents' place the two dogs always came first, even on the sofa.",
+  "user_example_de": "… an erster Stelle standen.",
+  "visual_idea": "Collocation 'an erster Stelle stehen' (top priority), as the user met it: two big dogs lie stretched out over the whole sofa while the parents sit happily on the floor in front of it. The humour makes 'the most important' visible and memorable. Rejected: a winner on the podium (reads as 'gewinnen / Platz eins') and the first person in a queue (literal, loses the priority meaning).",
+  "contrast_with": [
+    "Priorität haben",
+    "wichtig sein",
+    "Platz eins belegen"
+  ],
+  "image_prompt": "a cosy living room in an old German apartment, two large golden retrievers lie comfortably stretched out across the entire three-seat sofa on soft cushions, one with its head on a pillow, a middle-aged couple sits on the floor in front of the sofa leaning against it, smiling and looking up at the dogs, the woman strokes one dog, warm evening lamp light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "in a cosy living room two golden retrievers lie stretched out over the whole sofa, a middle-aged couple sits on the floor in front of it; one dog yawns and stretches, the woman smiles and strokes it; static camera",
+  "tags": [
+    "Familie",
+    "Tiere",
+    "an erster Stelle stehen",
+    "Priorität"
+  ]
+}

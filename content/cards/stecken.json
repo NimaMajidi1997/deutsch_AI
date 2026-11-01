@@ -1,0 +1,32 @@
+{
+  "lemma": "stecken",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "steckt",
+    "praeteritum": "steckte",
+    "perfekt": "hat gesteckt (südd./österr. intransitiv auch: ist gesteckt)"
+  },
+  "separable": false,
+  "rektion": "irgendwo (Dat.) stecken: im Stau, in Schwierigkeiten stecken; etw. irgendwohin (Akk.) stecken: den Schlüssel ins Schloss stecken",
+  "meaning_en": "to be stuck (somewhere); to put, to stick (something into something)",
+  "definition_de": "sich irgendwo befinden und nicht weiterkommen (im Stau, in Schwierigkeiten stecken); transitiv: etwas in eine Öffnung tun (den Schlüssel ins Schloss, die Hände in die Taschen stecken). Gehobenes Präteritum intransitiv: 'stak'.",
+  "example_de": "Wir stecken schon seit zwei Stunden im Stau, weil auf der Autobahn ein Unfall passiert ist.",
+  "example_en": "We've been stuck in a traffic jam for two hours because there was an accident on the motorway.",
+  "visual_idea": "Collocation 'im Stau stecken', the everyday use Germans say all the time: a bored, frustrated family sits in their car in an endless motionless jam on the Autobahn, blue lights of the accident far ahead. Shows the intransitive 'stuck' meaning with Dat. Rejected: 'den Schlüssel ins Schloss stecken' (small hand manipulation reads as aufschließen) and 'die Hände in die Taschen stecken' (reads as a pose, not an action).",
+  "contrast_with": [
+    "feststecken",
+    "stehen",
+    "warten"
+  ],
+  "image_prompt": "a German Autobahn completely jammed, endless rows of cars and trucks stand bumper to bumper on all three lanes up to the horizon, in the front a silver family car with open side window, the father at the wheel rests his head on his hand looking frustrated, two bored children in the back seat, far ahead tiny flashing blue lights of police and ambulance, hot afternoon haze, slightly elevated side view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "on a completely jammed Autobahn nothing moves, a frustrated father in a silver car sighs and drums his fingers on the steering wheel, the children in the back yawn, blue lights flash far ahead; static camera",
+  "tags": [
+    "Verkehr",
+    "Auto",
+    "im Stau stecken",
+    "Alltag"
+  ]
+}

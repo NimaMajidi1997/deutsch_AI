@@ -1,0 +1,34 @@
+{
+  "lemma": "rücken",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "rückt",
+    "praeteritum": "rückte",
+    "perfekt": "ist gerückt (zur Seite) / hat gerückt (den Stuhl)"
+  },
+  "separable": false,
+  "rektion": "(ein Stück) zur Seite rücken (ist); etw. (an/vor + Akk.) rücken (hat); in den Fokus / in den Mittelpunkt rücken",
+  "meaning_en": "to move over, to shift (a little); to push (furniture); in den Fokus rücken: to come into focus",
+  "definition_de": "sich oder etwas ein kleines Stück bewegen, meist zur Seite (Kannst du ein Stück rücken? den Stuhl an den Tisch rücken); übertragen: in den Fokus / in den Mittelpunkt rücken = wichtiger werden, mehr Aufmerksamkeit bekommen.",
+  "example_de": "Auf der vollen Parkbank rückten alle ein Stück zur Seite, damit die alte Dame Platz hatte.",
+  "example_en": "On the crowded park bench everyone moved over a bit so the old lady had room.",
+  "user_example_de": "Die Persönlichkeitsausformung rückt immer mehr in den Fokus.",
+  "visual_idea": "Collocation 'ein Stück zur Seite rücken' (the everyday 'Rück mal!'): three people squeeze together on a park bench and an old lady sits down on the freed end. The gap that opened is the visible result; a first+last-frame video shows the sliding. The user's 'in den Fokus rücken' lost because the figurative meaning has nothing concrete to draw; it is explained in definition_de.",
+  "contrast_with": [
+    "schieben",
+    "Platz machen",
+    "in den Fokus rücken"
+  ],
+  "image_prompt": "front view of a long green wooden park bench under a large chestnut tree in an autumn park, static camera; a young man in a green hoodie, a woman in a yellow coat and a teenager in a red cap sit squeezed close together on the left two thirds of the bench, leaning sideways and smiling; on the freed right end of the bench sits an elderly lady with white hair, a lilac coat and a wooden cane, smiling gratefully",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": true,
+  "video_start_prompt": "front view of a long green wooden park bench under a large chestnut tree in an autumn park, static camera; a young man in a green hoodie, a woman in a yellow coat and a teenager in a red cap sit spread out over the whole length of the bench with wide gaps between them; an elderly lady with white hair, a lilac coat and a wooden cane stands to the right of the bench and looks at it",
+  "video_prompt": "front view of a long park bench in an autumn park; the young man in a green hoodie, the woman in a yellow coat and the teenager in a red cap slide one after another to the left until they sit close together, and the elderly lady with white hair, a lilac coat and a wooden cane sits down on the freed right end; static camera",
+  "tags": [
+    "Alltag",
+    "Gesellschaft",
+    "zur Seite rücken",
+    "in den Fokus rücken"
+  ]
+}

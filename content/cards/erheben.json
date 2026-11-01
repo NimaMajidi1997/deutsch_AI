@@ -1,0 +1,33 @@
+{
+  "lemma": "erheben",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "erhebt",
+    "praeteritum": "erhob",
+    "perfekt": "hat erhoben"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) erheben: Daten, Gebühren, Steuern erheben; das Glas / die Stimme erheben; sich erheben (= aufstehen); Anspruch auf etw. (Akk.) erheben",
+  "meaning_en": "to collect (data), to levy (fees, taxes); to raise (a glass, one's voice); sich erheben: to rise",
+  "definition_de": "Daten oder Zahlen systematisch sammeln (Das Institut erhebt Daten zum Verkehr.); Geld verlangen (Gebühren, Steuern erheben); gehoben: etwas hochheben (das Glas erheben), sich erheben = aufstehen (Die Gäste erhoben sich.).",
+  "example_de": "Das Institut erhebt Daten zum Stadtverkehr, deshalb zählt ein Mitarbeiter an der Kreuzung alle Autos.",
+  "example_en": "The institute collects data on city traffic, so a staff member counts every car at the crossroads.",
+  "user_example_de": "Zudem werden die Daten, die das Institut erhebt, …",
+  "visual_idea": "Collocation 'Daten erheben', the meaning the user met: a staff member in an orange vest sits on a folding chair at a busy crossroads and clicks a tally counter for every passing car. Data collection becomes a concrete, slightly funny scene. The user's sentence is incomplete and 'Daten' and 'Institut' alone show nothing, so the new sentence keeps the collocation and adds a visible action. Rejected: 'das Glas erheben' (clear but formal, and reads as anstoßen) and 'Gebühren erheben' (a payment reads as bezahlen).",
+  "contrast_with": [
+    "sammeln",
+    "zählen",
+    "befragen"
+  ],
+  "image_prompt": "a young man in a bright orange high-visibility vest and a cap sits on a small folding chair at the edge of a busy city crossroads, he holds a small silver hand tally counter up in one hand and watches the passing cars with full concentration, many colorful cars drive past in front of him, old apartment buildings and a tram line behind, overcast daylight, side view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a young man in an orange high-visibility vest sits on a folding chair at a busy crossroads, cars drive past one after another and he clicks his silver tally counter for each one, nodding along; static side view",
+  "tags": [
+    "Wissenschaft",
+    "Verkehr",
+    "Daten erheben",
+    "Statistik"
+  ]
+}

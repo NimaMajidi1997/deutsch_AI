@@ -1,0 +1,32 @@
+{
+  "lemma": "aufgreifen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "greift auf",
+    "praeteritum": "griff auf",
+    "perfekt": "hat aufgegriffen"
+  },
+  "separable": true,
+  "rektion": "etw. (Akk.) aufgreifen: eine Idee, einen Vorschlag, ein Thema aufgreifen; jdn. aufgreifen (Polizei)",
+  "meaning_en": "to take up, to pick up (an idea, a suggestion, a topic); (police) to pick someone up",
+  "definition_de": "eine Idee, einen Vorschlag oder ein Thema übernehmen und damit weiterarbeiten (Die Stadt hat den Vorschlag aufgegriffen.); von der Polizei: jemanden finden und mitnehmen (Die Polizei griff den Jugendlichen am Bahnhof auf.).",
+  "example_de": "Die Stadt hat die Idee der Kinder aufgegriffen und genau ihren Spielplatz gebaut.",
+  "example_en": "The town took up the children's idea and built exactly their playground.",
+  "visual_idea": "Collocation 'eine Idee aufgreifen': a proud girl holds up her crayon drawing of a playground (red slide, tree house) in front of the brand-new real playground that looks exactly like it. Drawing next to reality shows that the idea was taken up and made real. Rejected: 'ein Thema in der Sitzung aufgreifen' (a meeting reads as diskutieren) and 'die Polizei greift jdn. auf' (reads as festnehmen/finden).",
+  "contrast_with": [
+    "übernehmen",
+    "umsetzen",
+    "aufheben"
+  ],
+  "image_prompt": "a proud girl about eight years old stands in the front and holds up a large crayon drawing toward the camera, the drawing shows a playground with a red slide, a wooden tree house and a blue swing, behind her the brand-new real playground looks exactly like the drawing with the same red slide, wooden tree house and blue swing, green park, sunny day, children playing in the background",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a girl holds up her crayon drawing of a playground, then slowly lowers it and reveals the real new playground behind her with the same red slide and wooden tree house, she smiles and runs toward it; static camera",
+  "tags": [
+    "Stadt",
+    "Kinder",
+    "eine Idee aufgreifen",
+    "einen Vorschlag aufgreifen"
+  ]
+}

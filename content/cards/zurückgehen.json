@@ -1,0 +1,33 @@
+{
+  "lemma": "zurückgehen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "geht zurück",
+    "praeteritum": "ging zurück",
+    "perfekt": "ist zurückgegangen"
+  },
+  "separable": true,
+  "rektion": "zurückgehen (um + Akk. / auf + Akk.): das Hochwasser, die Zahl geht zurück; auf etw. (Akk.) zurückgehen (= seinen Ursprung haben)",
+  "meaning_en": "to go down, to decrease, to recede; to go back; to date back to",
+  "definition_de": "weniger oder niedriger werden (Das Hochwasser / Die Zahl der Unfälle geht zurück.); wörtlich: an den Ausgangsort zurück gehen; auf etw. zurückgehen = dort seinen Ursprung haben (Der Brauch geht auf das Mittelalter zurück.). Gegenteil: ansteigen.",
+  "example_de": "Seit gestern geht das Hochwasser im Dorf zurück, doch an den Häusern sieht man den Schlamm.",
+  "example_en": "The flood in the village has been going down since yesterday, but you can see the mud on the houses.",
+  "visual_idea": "Collocation 'das Hochwasser geht zurück': the brown flood water has drained from a village street, and a dark mud line high on every house wall shows how high it was. The video goes from water up to the windowsills to wet cobblestones, so 'decreasing' is visible as a change. Rejected: 'die Zahlen gehen zurück' (charts attract fake numbers) and literal 'nach Hause zurückgehen' (reads as zurückkommen).",
+  "contrast_with": [
+    "ansteigen",
+    "sinken",
+    "zurückkommen"
+  ],
+  "image_prompt": "a narrow village street of old half-timbered houses seen from a slightly raised position at the end of the street, the brown flood water has drained away, only a few shallow muddy puddles remain on the wet cobblestones, a dark brown mud line runs along every house wall at the height of the ground floor windowsills, wet doors, grey cloudy sky slowly clearing, wide shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": true,
+  "video_start_prompt": "a narrow village street of old half-timbered houses seen from a slightly raised position at the end of the street, deep brown flood water fills the whole street and reaches up to the ground floor windowsills of every house, the doors are half under water, the cobblestones are not visible, grey cloudy sky, wide shot",
+  "video_prompt": "a narrow village street of half-timbered houses from a raised position; the deep brown flood water slowly sinks and drains away down the street, the wet cobblestones appear and a dark mud line stays on the house walls at windowsill height; static wide shot",
+  "tags": [
+    "Natur",
+    "Wetter",
+    "das Hochwasser geht zurück",
+    "weniger werden"
+  ]
+}

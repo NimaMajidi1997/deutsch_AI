@@ -54,6 +54,11 @@ HunyuanVideo: Tencent licenses have excluded the EU, so check before use.
   person description ("long brown hair, dark grey padded jacket, jeans") gave matching frames.
   `--with-start` now shares one seed per card. Even with the same seed, colours that the prompt leaves
   open can differ (red vs white doors) and flicker in the video: name them in the shared sentence.
+  The same holds for the background: "a rocky mountain peak" gave Dolomites in one frame and a
+  Matterhorn in the other (verschlechtern); "a single steep pyramid-shaped peak" fixed it.
+- Weather/light changes (verschlechtern: sunshine → storm) work well when people stay put and face
+  the camera in both frames. Hikers walking away in the start frame and toward the camera at the end
+  were not turned around but morphed from back to front view.
 - Direction of a person: "walks toward the camera, her back to the doors" drew her from behind,
   walking *into* the train (aussteigen read as einsteigen); "inside the train, facing the platform"
   did the same. Describe what faces the camera and where she stands ("on the raised floor inside

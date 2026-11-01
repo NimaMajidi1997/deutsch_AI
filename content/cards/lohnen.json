@@ -1,0 +1,33 @@
+{
+  "lemma": "lohnen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "lohnt sich",
+    "praeteritum": "lohnte sich",
+    "perfekt": "hat sich gelohnt"
+  },
+  "separable": false,
+  "rektion": "sich lohnen (für jdn.): Die Mühe / Das Warten hat sich gelohnt. Es lohnt sich, … zu + Inf.",
+  "meaning_en": "to be worth it, to pay off (sich lohnen)",
+  "definition_de": "die Mühe, Zeit oder das Geld wert sein (Das frühe Aufstehen hat sich gelohnt. Es lohnt sich, die Altstadt zu besuchen.); selten transitiv, gehoben: jdm. etw. lohnen (= danken). Verwandt: der Lohn.",
+  "example_de": "Für uns hat sich das frühe Aufstehen jedenfalls gelohnt: Der Sonnenaufgang über dem Meer war traumhaft.",
+  "example_en": "For us, getting up early was definitely worth it: the sunrise over the sea was magical.",
+  "user_example_de": "Für uns hat es sich jedenfalls gelohnt.",
+  "visual_idea": "Collocation 'das frühe Aufstehen hat sich gelohnt': a sleepy couple wrapped in blankets with a thermos sits on a cliff and gazes, amazed, at a glowing sunrise over the sea. Effort (blankets, tired faces, darkness behind) and reward (the sunrise) are in one frame. The user's sentence is kept almost word for word; only 'es' is replaced by a visible subject, since 'es' alone gives the image nothing to show. Rejected: 'der Aufstieg hat sich gelohnt' (summit view repeats the erreichen card) and 'das lange Warten hat sich gelohnt' (a queue reads as warten / Schlange stehen).",
+  "contrast_with": [
+    "sich auszahlen",
+    "wert sein",
+    "verdienen"
+  ],
+  "image_prompt": "a young couple sits close together on a rocky cliff above the sea at dawn, both wrapped in thick woollen blankets, sleepy faces with messy hair, the man holds a steaming thermos cup, their faces clearly visible in profile, both gaze in amazement at a huge glowing orange sun rising over the calm sea, the sky behind them still dark blue, golden light on their faces",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a young couple wrapped in blankets sits on a cliff at dawn, the orange sun slowly rises over the calm sea, golden light spreads over their faces, the woman smiles and leans her head on the man's shoulder; static camera",
+  "tags": [
+    "Reisen",
+    "Natur",
+    "sich lohnen",
+    "die Mühe hat sich gelohnt"
+  ]
+}

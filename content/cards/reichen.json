@@ -1,0 +1,32 @@
+{
+  "lemma": "reichen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "reicht",
+    "praeteritum": "reichte",
+    "perfekt": "hat gereicht"
+  },
+  "separable": false,
+  "rektion": "(für jdn./etw.) reichen = genug sein; jdm. etw. (Akk.) reichen = geben; bis + Akk. reichen",
+  "meaning_en": "to be enough; to hand, to pass; to reach (up to)",
+  "definition_de": "genug sein (Das Geld reicht nicht bis zum Monatsende. Jetzt reicht's!); auch: jdm. etwas geben (Kannst du mir das Salz reichen?) und bis zu einer Stelle gehen (Das Wasser reicht mir bis zum Knie.).",
+  "example_de": "Die kleine Decke reicht leider nicht für uns beide, deshalb frieren meine Füße.",
+  "example_en": "Unfortunately the small blanket isn't big enough for both of us, so my feet are cold.",
+  "visual_idea": "Collocation 'reicht nicht für uns beide': a couple on the sofa shares a far too small blanket; she is wrapped up, his feet in thin socks stick out and he shivers. The funny gap makes 'not enough' visible at once. Rejected: 'Kannst du mir das Salz reichen?' (small hand action, reads as geben) and 'das Wasser reicht bis zum Knie' (a less common use).",
+  "contrast_with": [
+    "erreichen",
+    "genügen",
+    "fehlen"
+  ],
+  "image_prompt": "a cosy living room on a winter evening, a young couple sits close together on a sofa under one small knitted blanket that is much too short, the woman is fully wrapped in it and laughs, the man is covered only up to his knees, his feet in thin striped socks stick far out from under the blanket and he pulls a face and shivers, snow falling outside the window, warm lamp light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "on a sofa a young couple shares a small knitted blanket; the man pulls it down over his cold feet, which uncovers the woman's shoulders, she pulls it back and laughs; static camera",
+  "tags": [
+    "Wohnen",
+    "Alltag",
+    "reicht nicht für",
+    "genug sein"
+  ]
+}

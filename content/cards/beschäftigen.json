@@ -1,0 +1,32 @@
+{
+  "lemma": "beschäftigen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "beschäftigt",
+    "praeteritum": "beschäftigte",
+    "perfekt": "hat beschäftigt"
+  },
+  "separable": false,
+  "rektion": "sich mit etw./jdm. (Dat.) beschäftigen; jdn. (Akk.) beschäftigen (= anstellen; jdn. gedanklich nicht loslassen); beschäftigt sein",
+  "meaning_en": "to occupy oneself with, to spend time on (sich mit); to employ; to keep busy",
+  "definition_de": "seine Zeit und Aufmerksamkeit einer Sache widmen (sich mit einem Hobby, einem Thema beschäftigen); jemanden als Mitarbeiter haben (Die Firma beschäftigt 200 Mitarbeiter.); jemanden gedanklich nicht loslassen (Die Frage beschäftigt mich.). 'beschäftigt sein' = viel zu tun haben.",
+  "example_de": "Seit seiner Rente beschäftigt sich mein Opa fast jeden Tag mit seinem alten Motorrad.",
+  "example_en": "Since he retired, my grandpa has spent almost every day working on his old motorbike.",
+  "visual_idea": "Collocation 'sich mit etw. beschäftigen': a grey-haired grandpa sits completely absorbed next to his half-restored vintage motorbike in a cosy garage, tools and spare parts around him. The deep, happy concentration shows 'spending one's time and attention on something'. Rejected: 'die Firma beschäftigt 200 Mitarbeiter' (a group of workers reads as arbeiten) and 'die Kinder beschäftigen' (playing children read as spielen).",
+  "contrast_with": [
+    "arbeiten",
+    "reparieren",
+    "sich kümmern um"
+  ],
+  "image_prompt": "a grey-haired grandpa in a blue work overall and reading glasses sits on a low stool in a cosy garage next to a shiny half-restored red vintage motorbike, he polishes its round chrome headlight with a cloth and smiles, completely absorbed, spare parts neatly laid out on a blanket on the floor, tools on the wall, warm light through an open garage door, side view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a grey-haired grandpa in a blue overall sits next to his red vintage motorbike in a cosy garage, slowly polishes the chrome headlight with a cloth, leans back and looks at it with a proud smile; static camera",
+  "tags": [
+    "Familie",
+    "Freizeit",
+    "sich mit etw. beschäftigen",
+    "Hobby"
+  ]
+}

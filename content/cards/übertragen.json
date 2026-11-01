@@ -1,0 +1,33 @@
+{
+  "lemma": "übertragen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "überträgt",
+    "praeteritum": "übertrug",
+    "perfekt": "hat übertragen"
+  },
+  "separable": false,
+  "rektion": "etw. (live / im Fernsehen) übertragen; etw. auf jdn./etw. übertragen (Daten, eine Krankheit, Aufgaben)",
+  "meaning_en": "to broadcast; to transfer, to transmit",
+  "definition_de": "eine Sendung im Radio oder Fernsehen senden (Das Spiel wird live übertragen.); auch: etwas von einer Stelle auf eine andere bringen (Daten aufs Handy übertragen, Mücken übertragen Krankheiten, jdm. eine Aufgabe übertragen). Nur untrennbar (übertrágen) gebräuchlich; als Adjektiv: im übertragenen Sinn.",
+  "example_de": "Das Endspiel wurde live im Fernsehen übertragen, und die ganze Familie fieberte zu Hause mit.",
+  "example_en": "The final was broadcast live on TV, and the whole family cheered along at home.",
+  "visual_idea": "Collocation 'live im Fernsehen übertragen': a split image, left the stadium with a big TV camera filming the match, right a living room where the family cheers at the same match on the TV. The two halves show the 'über' (from the stadium to the living room). Rejected: 'Mücken übertragen Krankheiten' (a mosquito on skin reads as stechen) and 'Daten übertragen' (screens attract fake text).",
+  "contrast_with": [
+    "senden",
+    "anschauen",
+    "übersetzen"
+  ],
+  "image_prompt": "split composition divided vertically into two halves: on the left half a large professional TV camera on a tripod with a cameraman at the edge of a floodlit football stadium, filming players in red and white shirts on the green pitch; on the right half a cosy living room at night where a family of four on a sofa cheers with raised arms at a large flat TV showing the same football match with players in red and white shirts",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background",
+  "needs_video": false,
+  "video_prompt": "split screen: on the left a cameraman films a football match in a floodlit stadium, a player scores; on the right a family on a sofa watches the same moment on TV and jumps up cheering; static camera",
+  "tags": [
+    "Medien",
+    "Sport",
+    "Familie",
+    "live übertragen",
+    "im Fernsehen übertragen"
+  ]
+}

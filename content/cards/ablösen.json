@@ -1,0 +1,32 @@
+{
+  "lemma": "ablösen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "löst ab",
+    "praeteritum": "löste ab",
+    "perfekt": "hat abgelöst"
+  },
+  "separable": true,
+  "rektion": "etw. (von etw. Dat.) ablösen; sich (von etw.) ablösen; jdn. ablösen (bei der Arbeit, am Steuer)",
+  "meaning_en": "to peel off, to detach; to take over from, to replace",
+  "definition_de": "etwas vorsichtig von einer Fläche lösen (die Tapete von der Wand ablösen; die Farbe löst sich ab); auch: jemanden bei einer Aufgabe ersetzen (Die Nachtschicht löst die Frühschicht ab. Wir haben uns am Steuer abgelöst.) oder etwas ersetzen (Das Handy hat die Kamera abgelöst.).",
+  "example_de": "Beim Renovieren haben wir die alte Tapete in langen Bahnen von der Wand abgelöst.",
+  "example_en": "When we renovated, we peeled the old wallpaper off the wall in long strips.",
+  "visual_idea": "Collocation 'die Tapete von der Wand ablösen': a long strip of flowery wallpaper hangs half peeled off the wall, with bare plaster behind it and a heap of strips on the floor. The big strip and the bare wall show 'ab-' (away from the surface) as a clear result. Rejected: 'sich am Steuer ablösen' (a key handover is a small hand action that reads as geben) and 'die Wache ablösen' (not everyday in Germany). The 'ersetzen' meaning is in definition_de.",
+  "contrast_with": [
+    "abreißen",
+    "ersetzen",
+    "ankleben"
+  ],
+  "image_prompt": "an empty room in an old apartment during renovation, a young man in paint-stained overalls stands on a wooden step ladder and pulls a long wide strip of old brown flowery wallpaper down from the wall with both hands, the strip curling and hanging down to the floor, half of the wall already bare grey plaster, a pile of torn wallpaper strips on a dust sheet on the floor, daylight from a tall window",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "in an empty room a young man on a step ladder slowly pulls a long strip of old flowery wallpaper off the wall from top to bottom, revealing bare grey plaster, the strip falls onto a pile on the floor; static camera",
+  "tags": [
+    "Wohnen",
+    "Haushalt",
+    "die Tapete ablösen",
+    "jdn. ablösen"
+  ]
+}

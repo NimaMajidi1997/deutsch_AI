@@ -1,0 +1,33 @@
+{
+  "lemma": "erscheinen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "erscheint",
+    "praeteritum": "erschien",
+    "perfekt": "ist erschienen"
+  },
+  "separable": false,
+  "rektion": "(irgendwo) erscheinen; jdm. ... erscheinen (= wirken); zu etw. (Dat.) erscheinen",
+  "meaning_en": "to appear; to be published; to seem",
+  "definition_de": "sichtbar werden, sich zeigen (Am Himmel erschien ein Regenbogen.); auch: veröffentlicht werden (Das Buch erscheint im Herbst.), zu einem Termin kommen (Er ist nicht zur Arbeit erschienen.) und wirken (Das erscheint mir seltsam.). Plötzlicher, alltagssprachlich: auftauchen.",
+  "example_de": "Nach dem heftigen Gewitter erschien über dem Dorf plötzlich ein riesiger Regenbogen.",
+  "example_en": "After the heavy thunderstorm, a huge rainbow suddenly appeared over the village.",
+  "visual_idea": "Collocation 'ein Regenbogen erscheint am Himmel': a bright double rainbow over a wet village with a church tower, villagers pointing up. Appearing is a change, so a first+last-frame video starts with the same grey sky without a rainbow. Rejected: 'das Buch erscheint' (books attract fake text) and 'nicht zur Arbeit erscheinen' (an empty chair reads as fehlen).",
+  "contrast_with": [
+    "auftauchen",
+    "verschwinden",
+    "scheinen"
+  ],
+  "image_prompt": "wide view over a small German village with red roofs and a white church tower after a thunderstorm, wet shining street in the foreground, dark grey storm clouds moving away on the left; a huge bright double rainbow now arches across the whole sky over the village, the sun breaks through on the right; two villagers on the street look up and point at the rainbow",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": true,
+  "video_start_prompt": "wide view over a small German village with red roofs and a white church tower after a thunderstorm, wet shining street in the foreground, dark grey storm clouds moving away on the left; the sky over the village is a plain grey without any rainbow, light drizzle; two villagers on the street look up at the grey sky",
+  "video_prompt": "wide view over a wet village with a church tower after a storm, grey sky; the sun breaks through on the right and a bright double rainbow slowly appears across the sky over the village, the two villagers on the street look up and point; static camera",
+  "tags": [
+    "Wetter",
+    "Natur",
+    "am Himmel erscheinen",
+    "ein Regenbogen erscheint"
+  ]
+}

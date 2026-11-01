@@ -1,0 +1,32 @@
+{
+  "lemma": "ansteigen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "steigt an",
+    "praeteritum": "stieg an",
+    "perfekt": "ist angestiegen"
+  },
+  "separable": true,
+  "rektion": "ansteigen (um + Akk. / auf + Akk.): die Temperatur steigt um 5 Grad an; die Straße, der Weg steigt (steil) an",
+  "meaning_en": "to rise, to increase; (of a road) to slope upward",
+  "definition_de": "höher oder mehr werden (Die Temperaturen / Die Preise steigen an.); von einer Straße oder einem Gelände: nach oben führen (Der Weg steigt steil an.). Gegenteil: zurückgehen, sinken, abfallen.",
+  "example_de": "Hinter dem Dorf steigt die Straße so steil an, dass wir unsere Fahrräder schieben müssen.",
+  "example_en": "Beyond the village the road climbs so steeply that we have to push our bikes.",
+  "visual_idea": "Collocation 'die Straße steigt steil an': a very steep country road climbs up a hill and two exhausted cyclists push their bikes up it. The slope itself shows 'rising', and the pushing adds humour. Rejected: 'die Temperaturen steigen an' (a thermometer needs numbers) and 'die Preise steigen an' (price tags attract text).",
+  "contrast_with": [
+    "zurückgehen",
+    "steigen",
+    "aufsteigen"
+  ],
+  "image_prompt": "a very steep narrow country road climbs straight up a green hill behind a small village with red roofs, the road rises sharply toward the top of the image, two exhausted cyclists in colorful jerseys and helmets push their bicycles up the steep road toward the camera, red faces and bent backs clearly visible, fields and a few trees on both sides, summer sunshine, low side view showing the slope",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "two exhausted cyclists push their bicycles slowly up a very steep country road above a village, one stops, wipes his forehead and looks up at how far the road still climbs; static low side view",
+  "tags": [
+    "Reisen",
+    "Sport",
+    "die Straße steigt steil an",
+    "mehr werden"
+  ]
+}

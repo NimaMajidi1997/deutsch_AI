@@ -1,0 +1,32 @@
+{
+  "lemma": "erreichen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "erreicht",
+    "praeteritum": "erreichte",
+    "perfekt": "hat erreicht"
+  },
+  "separable": false,
+  "rektion": "etw./jdn. (Akk.) erreichen: den Gipfel, das Ziel, den Zug erreichen; jdn. (telefonisch) erreichen",
+  "meaning_en": "to reach, to arrive at; to achieve; to get hold of (someone)",
+  "definition_de": "an ein Ziel kommen (den Gipfel, den Zug erreichen); ein Ziel verwirklichen (Sie hat viel erreicht.); mit jemandem Kontakt bekommen (Ich habe ihn telefonisch nicht erreicht.).",
+  "example_de": "Nach fünf Stunden Aufstieg haben wir endlich den Gipfel mit dem großen Kreuz erreicht.",
+  "example_en": "After a five-hour climb we finally reached the summit with the big cross.",
+  "visual_idea": "Collocation 'den Gipfel erreichen': two hikers arrive at a wooden summit cross and raise their arms, the long path they climbed winds down behind them. The arrival at the very top shows er- (until the goal is reached). Rejected: 'den Zug gerade noch erreichen' (a running person reads as einsteigen/verpassen) and 'jdn. telefonisch erreichen' (a phone call reads as telefonieren).",
+  "contrast_with": [
+    "reichen",
+    "ankommen",
+    "verpassen"
+  ],
+  "image_prompt": "two hikers with backpacks and trekking poles stand right next to a large wooden summit cross on a rocky alpine mountain top, both raise their arms high in joy, the narrow zigzag path they climbed winds far down the mountainside behind them, a sea of white clouds below, other peaks around, bright morning sun, wide shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "two hikers with backpacks climb the last steps of a rocky path, reach a large wooden summit cross and raise their arms in joy, a sea of clouds below; static wide shot",
+  "tags": [
+    "Wandern",
+    "Natur",
+    "den Gipfel erreichen",
+    "ein Ziel erreichen"
+  ]
+}

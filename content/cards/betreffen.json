@@ -1,0 +1,32 @@
+{
+  "lemma": "betreffen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "betrifft",
+    "praeteritum": "betraf",
+    "perfekt": "hat betroffen"
+  },
+  "separable": false,
+  "rektion": "jdn./etw. betreffen (Akk.); von etw. betroffen sein; was jdn./etw. betrifft, ...",
+  "meaning_en": "to affect, to concern",
+  "definition_de": "eine Wirkung auf jemanden oder etwas haben, jemanden angehen (Der Stromausfall betrifft das ganze Viertel. Von der Baustelle sind viele Anwohner betroffen. Was mich betrifft, ...)",
+  "example_de": "Der Stromausfall betraf gestern Abend das ganze Viertel, nur Kerzen brannten in den Fenstern.",
+  "example_en": "Last night the power cut affected the whole neighbourhood; only candles were burning in the windows.",
+  "visual_idea": "Collocation 'ein Stromausfall betrifft das Viertel': one whole street of Altbau houses is dark with only candlelight in the windows, while the rest of the city behind is brightly lit. The clear border between dark and lit shows exactly who is affected. Rejected: 'von der Baustelle betroffen sein' (reads as a building site) and 'was mich betrifft' (no image).",
+  "contrast_with": [
+    "treffen",
+    "angehen",
+    "betroffen sein"
+  ],
+  "image_prompt": "night view down a street of four-storey old apartment buildings in a German city neighbourhood, every window and street lamp in this street completely dark, only small warm candle flames glowing in several windows, a neighbour holds a candle on her balcony, a man in the street shines a phone torch, in the far background beyond the end of the street the rest of the city is brightly lit with many glowing windows",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a city street of old apartment buildings at night with lit windows; suddenly all windows and street lamps in this street go dark while the city in the background stays lit, then one by one small candle flames appear in the windows; static camera",
+  "tags": [
+    "Stadt",
+    "Wohnen",
+    "betroffen sein",
+    "Stromausfall"
+  ]
+}

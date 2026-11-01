@@ -1,0 +1,32 @@
+{
+  "lemma": "agieren",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "agiert",
+    "praeteritum": "agierte",
+    "perfekt": "hat agiert"
+  },
+  "separable": false,
+  "rektion": "als etw. (Nom.) agieren: als Vermittler, als Schiedsrichter agieren; + Adverb: sicher, international, geschickt agieren",
+  "meaning_en": "to act, to operate (in a role or in a certain way)",
+  "definition_de": "in einer bestimmten Rolle oder auf eine bestimmte Art handeln (als Vermittlerin agieren; Die Firma agiert weltweit.; Der Torwart agierte sehr sicher.); eher gehoben, oft in Presse und Sport. Selten: auf der Bühne spielen. Vgl. reagieren.",
+  "example_de": "Beim Streit um den Ball agierte meine Schwester als Vermittlerin zwischen den beiden Jungen.",
+  "example_en": "In the fight over the ball my sister acted as mediator between the two boys.",
+  "visual_idea": "Collocation 'als Vermittlerin agieren': a calm teenage girl stands between two angry little boys who both pull at one football, her hands raised to calm them down. Her role in the middle shows 'acting as something', the typical pattern 'als + Nom.'. Rejected: 'die Firma agiert international' (abstract, nothing to see) and 'der Torwart agierte sicher' (a save reads as halten/fangen).",
+  "contrast_with": [
+    "handeln",
+    "reagieren",
+    "vermitteln"
+  ],
+  "image_prompt": "on a green lawn in a park a calm teenage girl with a ponytail stands between two angry little boys, both boys hold the same black and white football with both hands and pull at it, frowning at each other, the girl kneels slightly in the middle with one open hand raised toward each boy, calm friendly face, all three faces clearly visible, sunny afternoon, medium shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "two little boys tug at one football on a park lawn, a teenage girl with a ponytail steps between them, raises her hands, talks calmly, and the boys let go and nod; static medium shot",
+  "tags": [
+    "Familie",
+    "Konflikt",
+    "als Vermittlerin agieren",
+    "Rolle"
+  ]
+}

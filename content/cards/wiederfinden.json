@@ -1,0 +1,32 @@
+{
+  "lemma": "wiederfinden",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "findet wieder",
+    "praeteritum": "fand wieder",
+    "perfekt": "hat wiedergefunden"
+  },
+  "separable": true,
+  "rektion": "jdn./etw. wiederfinden; sich (irgendwo) wiederfinden",
+  "meaning_en": "to find again (something or someone that was lost)",
+  "definition_de": "etwas oder jemanden finden, das oder den man verloren hatte (den Schlüssel, den Hund wiederfinden); übertragen: sich wiederfinden = plötzlich an einem Ort / in einer Lage sein, oder wieder zu sich selbst finden. Nur trennbar (wíederfinden).",
+  "example_de": "Nach zwei Tagen Suche haben wir unseren Hund endlich im Wald wiedergefunden.",
+  "example_en": "After two days of searching, we finally found our dog again in the forest.",
+  "visual_idea": "Collocation 'den Hund wiederfinden': at dusk at the forest edge a girl kneels and hugs a muddy, happy dog while her parents with torches run towards them. The torches and the dirty dog show the long search (the 'wieder'), the hug the joy of the reunion. Rejected: a key found under a sofa cushion (small object, reads as just finden) and a lost teddy at the Fundbüro (shelves of objects, less emotion).",
+  "contrast_with": [
+    "finden",
+    "verlieren",
+    "suchen"
+  ],
+  "image_prompt": "at dusk at the edge of a dark pine forest, a girl of about ten in a blue raincoat kneels on the muddy path and hugs a happy golden retriever whose fur is muddy and full of leaves, the dog licks her face, behind them her mother and father in rain jackets come running along the path holding bright torches, relieved faces, damp misty air, dramatic blue evening light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "at dusk at the forest edge a muddy golden retriever runs out of the trees towards a girl in a blue raincoat, she kneels and hugs it, her parents with torches come running behind her; static camera",
+  "tags": [
+    "Familie",
+    "Tiere",
+    "Gefühle",
+    "den Hund wiederfinden"
+  ]
+}

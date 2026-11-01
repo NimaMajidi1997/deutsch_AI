@@ -1,0 +1,33 @@
+{
+  "lemma": "sich abzeichnen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "zeichnet sich ab",
+    "praeteritum": "zeichnete sich ab",
+    "perfekt": "hat sich abgezeichnet"
+  },
+  "separable": true,
+  "rektion": "sich (am Horizont / gegen den Himmel) abzeichnen; es zeichnet sich ab, dass ...",
+  "meaning_en": "to become apparent, to loom, to emerge; to stand out (against)",
+  "definition_de": "langsam sichtbar oder erkennbar werden (Am Horizont zeichnet sich ein Gewitter ab. Eine Lösung zeichnet sich ab.); auch: sich als Umriss gegen etwas abheben. Ohne 'sich': etwas abzeichnen = nachzeichnen, kopieren oder mit dem Kürzel unterschreiben.",
+  "example_de": "Während unseres Picknicks zeichnete sich am Horizont schon ein schweres Gewitter ab.",
+  "example_en": "During our picnic a heavy thunderstorm was already looming on the horizon.",
+  "visual_idea": "Collocation 'am Horizont zeichnet sich ein Gewitter ab': a family still in sunshine on a picnic blanket looks towards a huge dark storm cloud rising on the horizon over golden fields. The storm is clearly visible but still far away, which is exactly 'becoming apparent'. Rejected: a castle silhouette against the evening sky (reads as just a sunset) and 'eine Zeichnung abzeichnen' (small hand action on paper, fake text).",
+  "contrast_with": [
+    "sich zeigen",
+    "drohen",
+    "abzeichnen (kopieren, mit Kürzel unterschreiben)"
+  ],
+  "image_prompt": "a family of four on a red checkered picnic blanket in a sunny green meadow in the foreground, a basket, bread and fruit on the blanket, all four turn and look towards the horizon, where a huge dark blue-black thunderstorm cloud towers high above golden wheat fields, a thin lightning bolt far away under it, the family and the meadow still in bright sunshine, wide landscape view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a family has a picnic in a sunny meadow; far away on the horizon a dark thunderstorm cloud slowly grows taller over the golden fields and a lightning bolt flashes, the family turns and looks at it; static wide shot",
+  "tags": [
+    "Wetter",
+    "Natur",
+    "Familie",
+    "sich am Horizont abzeichnen",
+    "es zeichnet sich ab"
+  ]
+}

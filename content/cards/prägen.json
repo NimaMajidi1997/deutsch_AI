@@ -1,0 +1,32 @@
+{
+  "lemma": "prägen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "prägt",
+    "praeteritum": "prägte",
+    "perfekt": "hat geprägt"
+  },
+  "separable": false,
+  "rektion": "etw./jdn. prägen (das Stadtbild, die Landschaft prägen); von etw. geprägt sein",
+  "meaning_en": "to shape, to characterise; to have a lasting influence on",
+  "definition_de": "einer Sache oder einem Menschen einen typischen, bleibenden Charakter geben (Weinberge prägen die Landschaft. Die Kindheit am Meer hat sie geprägt.); ursprünglich: Münzen prägen (ein Bild in Metall drücken); auch: einen Begriff prägen.",
+  "example_de": "Bunte Fachwerkhäuser prägen das Stadtbild der kleinen Altstadt, durch die wir gestern spazierten.",
+  "example_en": "Colourful half-timbered houses shape the look of the small old town we walked through yesterday.",
+  "visual_idea": "Collocation 'das Stadtbild prägen': a cobbled old-town lane where every single facade is a crooked, colourful half-timbered house, so the houses are clearly what gives the town its character; the strolling couple matches 'spazierten'. Rejected: 'die Kindheit hat ihn geprägt' (abstract, reads as aufwachsen) and 'Münzen prägen' (small object, rare in everyday life).",
+  "contrast_with": [
+    "beeinflussen",
+    "kennzeichnen",
+    "formen"
+  ],
+  "image_prompt": "a narrow cobblestone lane in a small medieval German old town, lined on both sides by crooked colourful half-timbered houses, every facade with dark wooden beams and red, yellow, green and white plaster fields, window boxes with red geraniums, plain facades without any signs, a couple strolling hand in hand away down the middle of the lane, soft morning sunlight, eye-level view along the lane",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a couple strolls slowly hand in hand down a cobblestone lane lined with colourful half-timbered houses, geraniums in the window boxes, soft morning light; slow forward camera glide along the lane",
+  "tags": [
+    "Stadt",
+    "Reisen",
+    "das Stadtbild prägen",
+    "geprägt sein von"
+  ]
+}

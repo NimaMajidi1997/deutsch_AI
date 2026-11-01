@@ -1,0 +1,32 @@
+{
+  "lemma": "verschreiben",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "verschreibt",
+    "praeteritum": "verschrieb",
+    "perfekt": "hat verschrieben"
+  },
+  "separable": false,
+  "rektion": "jdm. etw. (Akk.) verschreiben (ein Medikament, gegen etw.); sich verschreiben (= falsch schreiben); sich einer Sache (Dat.) verschreiben",
+  "meaning_en": "to prescribe (medicine); sich verschreiben: to make a slip of the pen",
+  "definition_de": "als Arzt ein Medikament anordnen (Die Ärztin hat mir Tabletten verschrieben.); sich verschreiben: beim Schreiben einen Fehler machen (ver- = falsch); gehoben: sich einer Sache verschreiben = sich ihr ganz widmen.",
+  "example_de": "Die Ärztin hat mir gegen den starken Husten einen Hustensaft und Tabletten verschrieben.",
+  "example_en": "The doctor prescribed me cough syrup and tablets for my bad cough.",
+  "visual_idea": "Collocation 'jdm. ein Medikament verschreiben': in a German doctor's office a friendly doctor hands the pink prescription slip (Kassenrezept) across the desk to a coughing patient, a bottle of cough syrup and a tablet box beside it. The pink slip is the iconic German symbol for a prescription. Rejected: 'sich verschreiben' (a crossed-out word needs text) and 'sich der Musik verschreiben' (abstract, reads as Musik machen).",
+  "contrast_with": [
+    "beschreiben",
+    "schreiben",
+    "empfehlen"
+  ],
+  "image_prompt": "in a bright German doctor's office a friendly female doctor in a white coat with a stethoscope sits behind her desk and hands a small blank pink paper slip across the desk to a pale man in a grey scarf who coughs into his elbow, on the desk a brown bottle of cough syrup and a small white tablet box with plain blank labels, medium shot, soft daylight",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a female doctor in a white coat signs a small pink slip at her desk and hands it to a pale man in a grey scarf who coughs into his elbow, he takes it and nods gratefully; static medium shot",
+  "tags": [
+    "Gesundheit",
+    "Arzt",
+    "ein Medikament verschreiben",
+    "Rezept"
+  ]
+}

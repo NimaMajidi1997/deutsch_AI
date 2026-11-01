@@ -1,0 +1,33 @@
+{
+  "lemma": "verschlechtern",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "verschlechtert (sich)",
+    "praeteritum": "verschlechterte (sich)",
+    "perfekt": "hat (sich) verschlechtert"
+  },
+  "separable": false,
+  "rektion": "sich verschlechtern: das Wetter, die Lage, der Zustand verschlechtert sich; etw. (Akk.) verschlechtern",
+  "meaning_en": "to get worse, to deteriorate (sich); to make something worse",
+  "definition_de": "schlechter werden (Das Wetter / Sein Gesundheitszustand hat sich verschlechtert.); transitiv: etwas schlechter machen (Der Regen verschlechtert die Sicht.). Gegenteil: sich verbessern.",
+  "example_de": "Während unseres Picknicks auf der Alm hat sich das Wetter plötzlich stark verschlechtert.",
+  "example_en": "During our picnic on the alpine pasture the weather suddenly got much worse.",
+  "visual_idea": "Collocation 'das Wetter verschlechtert sich': a couple's sunny picnic on an alpine meadow is ruined as black thunderclouds, rain and lightning roll over the peak; the two sit in the same place and only the weather and their faces change, so the video shows 'getting worse' as one clear change. Rejected: 'der Gesundheitszustand verschlechtert sich' (a hospital bed reads as krank sein) and 'die Noten verschlechtern sich' (paper attracts fake text). Earlier version (hikers turning back on a path) failed: start and end frame had different layouts and the hikers faced opposite ways, so Wan morphed the scene instead of showing the weather change.",
+  "contrast_with": [
+    "sich verbessern",
+    "schlecht sein",
+    "sich ändern"
+  ],
+  "image_prompt": "wide view of a green alpine meadow below a single steep pyramid-shaped dark rocky peak with snow fields on its flanks in the center background, snowy mountain ridges on both sides, in the front left a young couple sits on a red checked picnic blanket facing the camera, the woman with long brown hair in a red rain jacket, the man with short dark hair and a beard in a blue rain jacket, a wicker picnic basket beside them, the sky over the peak is now filled with heavy black thunderclouds, a lightning bolt strikes behind the peak, heavy rain falls on the meadow, wind blows the grass flat, the couple has pulled their hoods up and looks up at the sky with shocked, wet faces, dark stormy light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": true,
+  "video_start_prompt": "wide view of a green alpine meadow below a single steep pyramid-shaped dark rocky peak with snow fields on its flanks in the center background, snowy mountain ridges on both sides, in the front left a young couple sits on a red checked picnic blanket facing the camera, the woman with long brown hair in a red rain jacket, the man with short dark hair and a beard in a blue rain jacket, a wicker picnic basket beside them, the sky is clear blue with a few small white clouds, bright warm sunshine on the meadow, both hoods lie down on their shoulders, her long brown hair and his short dark hair uncovered, the couple smiles relaxed, cheerful summer light",
+  "video_prompt": "wide view of an alpine meadow below a pyramid-shaped snowy peak, a couple in red and blue rain jackets sits on a red checked picnic blanket in the front left facing the camera; the clear blue sky slowly fills with heavy black thunderclouds, the light turns grey, rain starts, lightning flashes behind the peak, the couple stops smiling, pulls up their hoods and looks up at the sky; static camera",
+  "tags": [
+    "Wetter",
+    "Freizeit",
+    "das Wetter verschlechtert sich",
+    "Veränderung"
+  ]
+}

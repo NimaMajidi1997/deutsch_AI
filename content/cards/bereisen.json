@@ -1,0 +1,32 @@
+{
+  "lemma": "bereisen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "bereist",
+    "praeteritum": "bereiste",
+    "perfekt": "hat bereist"
+  },
+  "separable": false,
+  "rektion": "ein Land / eine Region (Akk.) bereisen",
+  "meaning_en": "to travel around, to tour (a country or region)",
+  "definition_de": "durch ein Land oder eine Gegend reisen und dabei viele Orte besuchen (Sie hat ganz Südamerika bereist.); be- macht das Land zum direkten Objekt: in ein Land reisen → ein Land bereisen.",
+  "example_de": "Im letzten Sommer haben wir mit dem Wohnmobil ganz Norwegen bereist, von Fjord zu Fjord.",
+  "example_en": "Last summer we travelled all over Norway in a camper van, from fjord to fjord.",
+  "visual_idea": "Collocation 'ein Land bereisen': a camper van at a viewpoint high above a fjord, and the road winds on through fjord after fjord into the far distance. The long road through many places shows 'durch ein ganzes Land reisen', not just one trip from A to B. Rejected: a backpacker collage of countries (multiple panels) and a suitcase with stickers (fake text).",
+  "contrast_with": [
+    "reisen (nach/in + Akk.)",
+    "besuchen",
+    "durchreisen"
+  ],
+  "image_prompt": "high viewpoint over a long deep Norwegian fjord in summer, a white camper van parked at a roadside viewpoint in the foreground, a couple stands next to it looking out over the view, a narrow road winds from the camper down along the steep green mountainsides and continues far into the distance past several more fjords, waterfalls and small red wooden houses, snow on the mountain tops, blue sky, wide landscape view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a white camper van drives slowly along a narrow road winding beside a deep fjord, past waterfalls and red wooden houses, more fjords and snowy mountains ahead; slow aerial camera following the van",
+  "tags": [
+    "Reisen",
+    "Natur",
+    "ein Land bereisen",
+    "mit dem Wohnmobil"
+  ]
+}

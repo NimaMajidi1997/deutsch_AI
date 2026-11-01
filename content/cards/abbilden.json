@@ -1,0 +1,32 @@
+{
+  "lemma": "abbilden",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "bildet ab",
+    "praeteritum": "bildete ab",
+    "perfekt": "hat abgebildet"
+  },
+  "separable": true,
+  "rektion": "jdn./etw. (Akk.) abbilden; auf etw. (Dat.) abgebildet sein (auf dem Foto, auf der Münze)",
+  "meaning_en": "to depict, to show (in a picture); auf dem Foto abgebildet sein: to be shown in the photo",
+  "definition_de": "jemanden oder etwas in einem Bild, Foto oder einer Grafik zeigen (Auf dem Foto ist meine Oma abgebildet.); übertragen: etwas genau wiedergeben (Die Statistik bildet die Realität nicht ab.).",
+  "example_de": "Auf dem alten Foto im Silberrahmen ist meine Oma als junge Braut abgebildet.",
+  "example_en": "My grandma is shown as a young bride in the old photo in the silver frame.",
+  "visual_idea": "Collocation 'auf dem Foto abgebildet sein': a smiling grandma holds up a framed black-and-white wedding photo next to her face, and the young bride in it is clearly her. Picture-in-picture makes 'what is shown in an image' visible, and the Zustandspassiv 'ist abgebildet' is the typical form. Rejected: 'die Grafik bildet die Entwicklung ab' (charts attract fake numbers and text) and 'auf der Münze ist ein Adler abgebildet' (small detail, hard to draw clearly).",
+  "contrast_with": [
+    "zeigen",
+    "fotografieren",
+    "malen"
+  ],
+  "image_prompt": "a smiling grandma with short white hair and a lilac cardigan sits on a sofa in a cosy living room and holds up a large ornate silver picture frame next to her face, inside the frame a clear black-and-white wedding photo of a young bride in a white veil with the same face and smile, the frame faces the camera, soft afternoon window light, close medium shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a grandma with white hair sits on a sofa, lifts a silver-framed black-and-white wedding photo, looks at it fondly, then turns it toward the camera and smiles next to it; static camera",
+  "tags": [
+    "Familie",
+    "Erinnerungen",
+    "auf dem Foto abgebildet sein",
+    "Bild"
+  ]
+}

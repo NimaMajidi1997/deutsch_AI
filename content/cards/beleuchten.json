@@ -1,0 +1,32 @@
+{
+  "lemma": "beleuchten",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "beleuchtet",
+    "praeteritum": "beleuchtete",
+    "perfekt": "hat beleuchtet"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) beleuchten: ein Gebäude, die Bühne beleuchten; ein Thema (von allen Seiten) beleuchten",
+  "meaning_en": "to light up, to illuminate; to examine (a topic)",
+  "definition_de": "Licht auf etwas richten, sodass es hell ist (Die Burg wird nachts beleuchtet.); übertragen: ein Thema genau untersuchen und darstellen (Der Artikel beleuchtet die Ursachen der Krise.).",
+  "example_de": "Nachts wird die alte Burg über unserer Stadt von unten hell beleuchtet.",
+  "example_en": "At night the old castle above our town is brightly lit from below.",
+  "visual_idea": "Collocation 'ein Gebäude wird beleuchtet': a medieval castle on a hill glows golden in floodlights against the dark night sky, the beams visibly come from below, the town beneath is dark. The passive 'wird beleuchtet' is the typical form. Rejected: 'die Bühne beleuchten' (a spotlight on a singer reads as singen/auftreten) and 'ein Thema beleuchten' (abstract, nothing to see).",
+  "contrast_with": [
+    "leuchten",
+    "anmachen",
+    "scheinen"
+  ],
+  "image_prompt": "a medieval stone castle with towers on a steep wooded hill at night, bright golden floodlights at the foot of its walls shine upward and light the whole castle, visible soft beams of light rising from below, deep dark blue night sky with a few stars, below the hill a dark small German town with only tiny warm windows and red roofs, wide shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a dark medieval castle on a wooded hill at dusk; one after another the floodlights at the foot of its walls switch on and light the castle in bright gold against the night sky, the town below stays dark; static wide shot",
+  "tags": [
+    "Stadt",
+    "Licht",
+    "ein Gebäude beleuchten",
+    "Nacht"
+  ]
+}

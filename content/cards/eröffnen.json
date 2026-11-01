@@ -1,0 +1,32 @@
+{
+  "lemma": "eröffnen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "eröffnet",
+    "praeteritum": "eröffnete",
+    "perfekt": "hat eröffnet"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) eröffnen: ein Geschäft, ein Café, ein Konto, eine Ausstellung, die Sitzung eröffnen; jdm. etw. eröffnen (= mitteilen)",
+  "meaning_en": "to open (a business, an account, an event) for the first time; to inaugurate",
+  "definition_de": "etwas Neues zum ersten Mal öffnen oder beginnen lassen (ein Café, ein Konto, eine Ausstellung eröffnen); gehoben: jemandem etwas Überraschendes mitteilen (Er eröffnete ihr, dass er kündigt.). Nicht zu verwechseln mit 'öffnen' (die Tür öffnen).",
+  "example_de": "Am Samstag hat meine Freundin ihr eigenes kleines Café in unserer Straße feierlich eröffnet.",
+  "example_en": "On Saturday my friend ceremonially opened her own little café on our street.",
+  "visual_idea": "Collocation 'ein Café / Geschäft eröffnen': the proud young owner cuts a wide red ribbon in front of her brand-new café while neighbours clap, balloons by the door. The ribbon-cutting marks 'opening for the first time', which separates eröffnen from öffnen. Rejected: 'ein Konto eröffnen' (a bank desk with forms attracts text and reads as unterschreiben) and 'eine Ausstellung eröffnen' (a speech reads as sprechen).",
+  "contrast_with": [
+    "öffnen",
+    "aufmachen",
+    "gründen"
+  ],
+  "image_prompt": "a proud smiling young woman in a dark green apron cuts a wide red ribbon with large scissors in front of the glass door of her brand-new small café in an old German street, plain unlettered dark green awning, bunches of colorful balloons and potted flowers by the entrance, a few neighbours stand around her and clap, warm morning sunlight, front view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a smiling young woman in a green apron stands in front of her new café holding big scissors at a red ribbon, she cuts it, the two ends fall down and the neighbours around her clap and cheer; static front view",
+  "tags": [
+    "Stadt",
+    "Arbeit",
+    "ein Café eröffnen",
+    "ein Geschäft eröffnen"
+  ]
+}

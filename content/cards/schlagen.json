@@ -1,0 +1,32 @@
+{
+  "lemma": "schlagen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "schlägt",
+    "praeteritum": "schlug",
+    "perfekt": "hat geschlagen"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) in etw. (Akk.) schlagen: einen Nagel in die Wand schlagen; jdn. schlagen (= besiegen, verletzen); Sahne schlagen; das Herz / die Uhr schlägt",
+  "meaning_en": "to hit, to strike, to hammer; to beat (an opponent); to whip (cream)",
+  "definition_de": "mit Kraft auf etwas treffen (einen Nagel in die Wand schlagen); einen Gegner besiegen (Wir haben sie 3:0 geschlagen.); Sahne schlagen (steif rühren); Herz und Uhr schlagen (Die Uhr schlägt zwölf.).",
+  "example_de": "Mein Vater schlägt einen Nagel in die Wand, damit wir das große Bild aufhängen können.",
+  "example_en": "My father hammers a nail into the wall so that we can hang up the big picture.",
+  "visual_idea": "Collocation 'einen Nagel in die Wand schlagen': a father on a stepladder swings a hammer at a nail in the wall while his daughter waits below holding a large landscape painting. The raised hammer is the iconic picture of 'schlagen' and the sentence shows Akk. + 'in die Wand'. Rejected: 'Sahne schlagen' (a hand mixer reads as rühren/mixen) and 'den Gegner schlagen' (a celebrating team reads as gewinnen).",
+  "contrast_with": [
+    "klopfen",
+    "aufhängen",
+    "besiegen"
+  ],
+  "image_prompt": "in a bright Altbau living room with a high white wall, a father in a checked shirt stands on a small wooden stepladder and swings a hammer at a nail he holds against the wall, his face and the front of his shirt clearly visible, his young daughter stands below and holds up a large framed landscape painting of mountains, ready to hang it, medium side view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a father in a checked shirt on a small stepladder holds a nail against a white wall and strikes it three times with a hammer until it sits firmly, his daughter below lifts the framed painting toward him; static medium side view",
+  "tags": [
+    "Wohnung",
+    "Werkzeug",
+    "einen Nagel in die Wand schlagen",
+    "Familie"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "lemma": "beschreiben",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "beschreibt",
+    "praeteritum": "beschrieb",
+    "perfekt": "hat beschrieben"
+  },
+  "separable": false,
+  "rektion": "(jdm.) jdn./etw. (Akk.) beschreiben: den Täter, den Weg, ein Bild beschreiben",
+  "meaning_en": "to describe",
+  "definition_de": "mit Worten sagen, wie jemand oder etwas aussieht oder ist (den Täter, den Weg, ein Bild beschreiben); wörtlich auch: ein Blatt beschreiben (= darauf schreiben).",
+  "example_de": "Die Zeugin hat dem Polizisten den Dieb so genau beschrieben, dass er ihn zeichnen konnte.",
+  "example_en": "The witness described the thief to the police officer so precisely that he could draw him.",
+  "visual_idea": "Collocation 'den Täter beschreiben': a witness gestures at her own chin to show a beard while a police officer next to her holds up a pencil sketch of a bearded man in a cap. Words turned into a face makes 'describing' visible and the scene is memorable. Rejected: 'jdm. den Weg beschreiben' (pointing down a street reads as zeigen) and 'ein Bild beschreiben' (a pupil talking reads as sprechen).",
+  "contrast_with": [
+    "erklären",
+    "erzählen",
+    "verschreiben"
+  ],
+  "image_prompt": "in a police station a middle-aged woman in a beige coat sits at a desk and describes a man, she touches her own chin with one hand to show a beard, a uniformed police officer next to her holds up a large pencil sketch of a man's face with a thick beard and a flat cap, the sketch faces the camera, plain office background, medium shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "in a police station a woman in a beige coat talks and gestures at her chin to show a beard, a police officer sketches with a pencil, then holds up the drawing of a bearded man in a cap and she nods firmly; static medium shot",
+  "tags": [
+    "Polizei",
+    "Kommunikation",
+    "den Täter beschreiben",
+    "Aussehen"
+  ]
+}
