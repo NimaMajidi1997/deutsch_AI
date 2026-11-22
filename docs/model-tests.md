@@ -43,6 +43,9 @@ HunyuanVideo: Tencent licenses have excluded the EU, so check before use.
   these become video cards.
 - Destruction: "a wave crashing into a sandcastle, half collapsing" came out with the castle fully
   intact. Describe the **remains** concretely (a low heap of wet sand, one broken tower stump).
+- Naming the object that is gone draws it whole: "a flat collapsed tent" and even "where a tent
+  stood" both gave a pitched tent (abbauen). Leave the word out and describe only the parts left
+  ("a flat green nylon sheet rolled up, a bundle of poles, a pale rectangle of grass").
 - Video: the start frame must show the **before** state (`video_start_prompt`). Wan does the action
   early and fast; timing words help only a little.
 - Start and card frames from two separate prompts got different camera angles (umfahren: side view

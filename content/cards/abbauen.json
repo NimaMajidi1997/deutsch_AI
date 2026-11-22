@@ -13,13 +13,13 @@
   "definition_de": "etwas, das aufgebaut war, in Teile zerlegen (ein Zelt, einen Stand abbauen); übertragen: etwas langsam weniger werden lassen (Stress, Vorurteile, Schulden, Arbeitsplätze abbauen).",
   "example_de": "Am letzten Morgen haben wir unser Zelt abgebaut und alles ins Auto gepackt.",
   "example_en": "On the last morning we took down our tent and packed everything into the car.",
-  "visual_idea": "Collocation 'ein Zelt abbauen' (literal and very everyday; 'Vorurteile/Stress abbauen' comes from it): the tent fabric lies flat on the grass next to a pale rectangle where it stood, the father pulls out the last pole and the daughter carries a rolled sleeping bag to the open car boot. Flat tent + pale grass + packed car show 'auf → ab'. Rejected: a stage being dismantled (scaffolding reads as bauen) and 'Stress abbauen' (abstract).",
+  "visual_idea": "Collocation 'ein Zelt abbauen' (literal and very everyday; 'Vorurteile/Stress abbauen' comes from it): a pale rectangle of grass marks where the tent stood, the father rolls up the flat tent fabric next to the folded poles and the daughter carries a rolled sleeping bag to the open car boot. Flat tent + pale grass + packed car show 'auf → ab'. Rejected: a stage being dismantled (scaffolding reads as bauen) and 'Stress abbauen' (abstract).",
   "contrast_with": [
     "aufbauen",
     "zerlegen",
     "abreißen"
   ],
-  "image_prompt": "morning at a campsite by a lake, on the grass lies a flat green tent, collapsed and spread out, next to it a pale yellowish rectangle of flattened grass shows where the tent stood, a father in a grey hoodie kneels and pulls the last long bent tent pole out of the fabric, his daughter about ten in a red jacket carries a rolled sleeping bag to the open boot of a packed estate car, misty lake behind, side view",
+  "image_prompt": "morning on an empty meadow by a lake, in the front a large empty pale yellowish rectangle of flattened grass, a father in a grey hoodie kneels at its edge and rolls up a large flat green nylon sheet into a tight roll, a bundle of thin folded aluminium poles and a few metal pegs lie beside him, his daughter about ten in a red jacket carries a rolled sleeping bag to the open boot of a packed estate car, nothing else on the meadow, misty lake behind, side view",
   "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
   "needs_video": false,
   "video_prompt": "at a campsite a father pulls the poles out of a green tent, the tent collapses flat onto the grass and he starts rolling it up while his daughter carries sleeping bags to the car; static side camera",
