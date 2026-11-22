@@ -1,0 +1,32 @@
+{
+  "lemma": "bereichern",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "bereichert",
+    "praeteritum": "bereicherte",
+    "perfekt": "hat bereichert"
+  },
+  "separable": false,
+  "rektion": "etw./jdn. (Akk.) (mit etw.) bereichern; sich (an etw./jdm.) bereichern (negativ)",
+  "meaning_en": "to enrich; sich bereichern: to enrich oneself (at others' expense)",
+  "definition_de": "etwas reicher, vielfältiger oder interessanter machen (Migranten bereichern unsere Kultur. Die Reise hat mich bereichert.); sich bereichern: sich unrechtmäßig Geld verschaffen (sich an fremdem Geld bereichern).",
+  "example_de": "Unsere neuen Nachbarn haben das Straßenfest mit Gerichten aus ihrer Heimat bereichert.",
+  "example_en": "Our new neighbours enriched the street party with dishes from their home countries.",
+  "visual_idea": "Collocation 'etw. mit etw. bereichern' (typical in migration texts: 'Zuwanderer bereichern die Kultur'): a long street-party table in an Altbau street, where only the near end has German potato salad and sausages and the rest is full of colourful dishes from many countries brought by neighbours of different origins. The contrast 'plain → much richer' makes the meaning visible. Rejected: international restaurants (shop signs attract text) and 'sich bereichern' (a man with money reads as stehlen).",
+  "contrast_with": [
+    "sich bereichern",
+    "verbessern",
+    "ergänzen"
+  ],
+  "image_prompt": "a long table on a closed residential street in front of old German Altbau houses at a summer street party, at the near end only a plain bowl of potato salad and a plate of sausages, the rest of the long table is full of colourful dishes, samosas, stuffed vine leaves, a big pan of paella, spring rolls, flatbreads and bright salads, smiling neighbours of different origins put more dishes on the table, string lights above, warm evening light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "at a street party a long table first has only potato salad and sausages at one end; one neighbour after another places colourful dishes from different countries on it until the table is full, and people smile; static camera",
+  "tags": [
+    "Migration",
+    "Essen",
+    "etw. mit etw. bereichern",
+    "Nachbarschaft"
+  ]
+}

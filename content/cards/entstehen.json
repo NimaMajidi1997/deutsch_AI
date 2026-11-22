@@ -1,0 +1,32 @@
+{
+  "lemma": "entstehen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "entsteht",
+    "praeteritum": "entstand",
+    "perfekt": "ist entstanden"
+  },
+  "separable": false,
+  "rektion": "(aus/durch etw.) entstehen; es entsteht etw. (Hier entsteht ein Wohngebiet.)",
+  "meaning_en": "to arise, to come into being, to be built",
+  "definition_de": "anfangen zu existieren, neu werden (Hier entsteht ein neues Wohnviertel. Aus der Idee ist eine Firma entstanden. Durch den Unfall ist ein Schaden entstanden.).",
+  "example_de": "Am Stadtrand entsteht gerade ein neues Wohnviertel mit Häusern, einem Spielplatz und einem Park.",
+  "example_en": "A new residential area with houses, a playground and a park is being built on the edge of town.",
+  "visual_idea": "Collocation 'Hier entsteht …' (known from construction signs all over Germany): one wide view of a new quarter growing from right to left, from bare foundations through grey shells with scaffolding to finished houses with a new playground and young park trees. The stages side by side show 'coming into being' in one frame. Rejected: a rainbow forming after rain (reads as erscheinen, which already has a card) and a friendship forming (abstract). No video: slow processes don't work as a Wan time-lapse.",
+  "contrast_with": [
+    "erscheinen",
+    "bauen",
+    "entwickeln"
+  ],
+  "image_prompt": "high wide view over a new residential quarter at the edge of a German town, three stages side by side from right to left: on the right only fresh concrete foundations on brown earth, in the middle grey raw house shells with scaffolding and two tall yellow tower cranes, on the left finished white townhouses with red roofs, a small new playground with a red slide and a young park with thin newly planted trees, green fields behind, sunny day",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "slow drone flight over a new residential quarter from the bare foundations on the right, past grey house shells with cranes, to the finished white houses with a playground on the left; smooth slow camera pan",
+  "tags": [
+    "Stadt",
+    "Wohnen",
+    "Hier entsteht …",
+    "etw. entsteht"
+  ]
+}

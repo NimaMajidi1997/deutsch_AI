@@ -1,0 +1,32 @@
+{
+  "lemma": "belegen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "belegt",
+    "praeteritum": "belegte",
+    "perfekt": "hat belegt"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) mit etw. (Dat.) belegen (ein Brot); einen Kurs, einen Platz belegen; etw. (mit Zahlen) belegen (beweisen)",
+  "meaning_en": "to top (bread); to take (a course); to occupy (a place, a rank); to prove (with evidence)",
+  "definition_de": "etwas auf etwas legen (ein Brötchen mit Käse belegen); auch: einen Kurs belegen (daran teilnehmen), den ersten Platz belegen, einen Platz belegen (reservieren) und etwas belegen = beweisen (Studien belegen, dass …).",
+  "example_de": "Zum Frühstück belegt mein Mitbewohner sein Brötchen immer dick mit Käse, Schinken, Tomaten und Gurken.",
+  "example_en": "For breakfast my flatmate always tops his bread roll thickly with cheese, ham, tomatoes and cucumbers.",
+  "visual_idea": "Collocation 'ein Brötchen mit etw. belegen' (the literal core: be-legen = put on top): a young man proudly holds up an absurdly high bread roll stacked with cheese, ham, tomato and cucumber slices while his flatmate laughs. Clear result state + humour, and every noun of the sentence is visible. Rejected: 'den ersten Platz belegen' (a podium reads as gewinnen) and 'Studien belegen' (abstract, charts attract text).",
+  "contrast_with": [
+    "bestreichen",
+    "beweisen",
+    "legen"
+  ],
+  "image_prompt": "at a wooden kitchen table in a shared flat a young man with curly hair proudly holds up a huge bread roll stacked absurdly high with layers of cheese slices, ham, tomato slices, cucumber slices and lettuce, almost falling apart, his flatmate across the table laughs, on the table a cutting board with leftover cheese, tomatoes and a cucumber, morning light from the window",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a young man at a kitchen table puts one more slice of cheese and a tomato slice on his already very high bread roll, then proudly holds it up while his flatmate laughs; static camera",
+  "tags": [
+    "Essen",
+    "Frühstück",
+    "ein Brötchen belegen",
+    "einen Kurs belegen"
+  ]
+}

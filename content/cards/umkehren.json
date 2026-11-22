@@ -1,0 +1,33 @@
+{
+  "lemma": "umkehren",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "kehrt um",
+    "praeteritum": "kehrte um",
+    "perfekt": "ist umgekehrt"
+  },
+  "separable": true,
+  "stress": "úmkehren",
+  "rektion": "umkehren (ist umgekehrt: zurückgehen); etw. (Akk.) umkehren (hat umgekehrt: die Reihenfolge, einen Trend umkehren)",
+  "meaning_en": "to turn back; to reverse",
+  "definition_de": "nicht weitergehen, sondern auf demselben Weg zurückgehen oder -fahren (kurz vor dem Gipfel umkehren); transitiv: etwas ins Gegenteil drehen (die Reihenfolge, eine Entwicklung umkehren). Eine untrennbare Form gibt es nicht.",
+  "example_de": "Kurz vor dem Gipfel zog ein Gewitter auf, also kehrten wir sofort um.",
+  "example_en": "Just before the summit a thunderstorm came up, so we turned back at once.",
+  "visual_idea": "Collocation 'kurz vor dem Gipfel umkehren': two hikers hurry down the path toward the camera, glancing back at the summit just above them, which is covered by a black thunderstorm cloud with lightning. Summit right behind + walking away from it shows 'turn back', and the storm gives the reason and the drama. Rejected: a car making a U-turn (reads as wenden) and 'die Reihenfolge umkehren' (abstract). No video: Wan morphs a back view into a front view instead of turning people around.",
+  "contrast_with": [
+    "zurückkehren",
+    "wenden",
+    "umdrehen"
+  ],
+  "image_prompt": "two hikers, a man in a red jacket and a woman in a blue jacket, hurry down a rocky mountain path toward the camera, their faces and the front of their jackets clearly visible, both glance back worriedly over their shoulders, just behind them the path climbs to a single steep pyramid-shaped peak only a short way above, covered by a huge black thunderstorm cloud with a bolt of lightning, wind, first raindrops",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "two hikers in red and blue jackets walk quickly down a rocky path toward the camera while a black thunderstorm cloud with lightning covers the steep peak behind them, they glance back worriedly; static camera",
+  "tags": [
+    "Natur",
+    "Berge",
+    "kurz vor dem Ziel umkehren",
+    "Wetter"
+  ]
+}

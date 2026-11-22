@@ -1,0 +1,33 @@
+{
+  "lemma": "anlegen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "legt an",
+    "praeteritum": "legte an",
+    "perfekt": "hat angelegt"
+  },
+  "separable": true,
+  "rektion": "etw. (Akk.) anlegen (einen Garten, eine Liste, Geld); auf etw. (Akk.) angelegt sein (auf Dauer angelegt); (Schiff) am Hafen anlegen; sich mit jdm. anlegen",
+  "meaning_en": "to lay out, to create (a garden); to invest; (ship) to dock; angelegt sein auf: to be designed for",
+  "definition_de": "etwas planen und neu einrichten (einen Garten, einen Park, eine Datei anlegen); daher: auf etwas angelegt sein = dafür geplant sein (Das Projekt ist auf Dauer angelegt.); auch: Geld anlegen (investieren), ein Schiff legt an, einen Verband anlegen.",
+  "example_de": "Letzten Frühling haben wir hinter dem Haus einen Gemüsegarten mit vier Beeten angelegt.",
+  "example_en": "Last spring we laid out a vegetable garden with four beds behind the house.",
+  "user_example_de": "Migration ist oft nicht auf Dauer angelegt.",
+  "visual_idea": "Collocation 'einen Garten anlegen': four new wooden raised beds with fresh soil and rows of seedlings stand on the lawn, and the proud couple leans on spade and wheelbarrow. 'Planned and newly set up' is the core meaning, which also explains 'auf Dauer angelegt' (= so geplant). User's sentence lost: 'auf Dauer angelegt sein' is abstract and has no visible scene. Rejected also: a ferry docking (clear, but unrelated to the user's meaning).",
+  "contrast_with": [
+    "anlegen (Schiff)",
+    "Geld anlegen",
+    "pflanzen",
+    "bauen"
+  ],
+  "image_prompt": "the back garden of a German terraced house in spring, four new wooden raised beds stand in a neat row on the lawn, filled with dark fresh soil and straight rows of small young lettuce and tomato seedlings, a fresh gravel path runs between them, a smiling couple in their thirties in work clothes stands proudly beside the beds, he leans on a spade, she rests her hands on a green wheelbarrow, sunny day",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a couple stands in their back garden beside four new raised beds with fresh soil and young seedlings; she plants the last lettuce seedling, he leans on the spade and they look proudly at the finished garden; static camera",
+  "tags": [
+    "Haus & Garten",
+    "einen Garten anlegen",
+    "auf Dauer angelegt sein"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "lemma": "entziehen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "entzieht",
+    "praeteritum": "entzog",
+    "perfekt": "hat entzogen"
+  },
+  "separable": false,
+  "rektion": "jdm. etw. (Akk.) entziehen (den Führerschein, das Vertrauen, das Wort); sich etw. (Dat.) entziehen (der Verantwortung)",
+  "meaning_en": "to withdraw, to revoke, to take away (officially)",
+  "definition_de": "jemandem etwas wegnehmen, meistens offiziell (den Führerschein, die Erlaubnis entziehen); sich einer Sache entziehen: ihr ausweichen (sich der Verantwortung entziehen); auch: Die Sonne entzieht dem Boden Wasser.",
+  "example_de": "Weil er betrunken Auto gefahren war, hat die Polizei ihm den Führerschein entzogen.",
+  "example_en": "Because he had driven drunk, the police took away his driving licence.",
+  "visual_idea": "Collocation 'jdm. den Führerschein entziehen' (the most frequent one): at night by the road a police officer keeps the driving licence card in one hand and a breathalyser in the other, while the driver stands by his car with his head down and a hand on his forehead. Official taking-away + guilty driver show entziehen, not just wegnehmen. Rejected: 'sich der Verantwortung entziehen' (abstract) and 'die Sonne entzieht dem Boden Wasser' (reads as austrocknen).",
+  "contrast_with": [
+    "wegnehmen",
+    "abnehmen",
+    "verbieten"
+  ],
+  "image_prompt": "at night at the side of a country road a German police car with flashing blue lights, a female police officer in a dark blue uniform holds up a small plain pink plastic card with only a tiny portrait photo in one hand and a small breathalyser device in the other, next to his silver car a man in his thirties stands with his head down and one hand on his forehead, ashamed, headlights glowing, medium shot",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "at night by a police car with blue lights a police officer looks at a breathalyser, then takes the pink driving licence card and keeps it, the driver lowers his head and puts his hand on his forehead; static camera",
+  "tags": [
+    "Verkehr",
+    "Polizei",
+    "jdm. den Führerschein entziehen"
+  ]
+}

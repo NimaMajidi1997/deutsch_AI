@@ -1,0 +1,33 @@
+{
+  "lemma": "abgeben",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "gibt ab",
+    "praeteritum": "gab ab",
+    "perfekt": "hat abgegeben"
+  },
+  "separable": true,
+  "rektion": "jdm. etw. (Akk.) (von etw.) abgeben; etw. (bei jdm.) abgeben (den Schlüssel, eine Arbeit); eine Prognose, eine Stimme, eine Erklärung abgeben",
+  "meaning_en": "to give (part of something) to someone; to hand in; eine Prognose abgeben: to make a forecast",
+  "definition_de": "jemandem einen Teil von etwas geben (Gibst du mir etwas ab?); etwas an jemanden übergeben (den Schlüssel an der Rezeption, die Hausarbeit abgeben); in festen Verbindungen: eine Prognose, eine Stimme, ein Urteil abgeben (machen).",
+  "example_de": "Weil ihr Bruder so traurig schaute, gab Lena ihm ein großes Stück von ihrer Schokolade ab.",
+  "example_en": "Because her brother looked so sad, Lena gave him a big piece of her chocolate.",
+  "user_example_de": "Eine Prognose abgeben.",
+  "visual_idea": "Collocation 'jdm. etw. (von etw.) abgeben': on a park bench a girl holds out a big piece of her chocolate bar to her little brother, whose teary face starts to smile, and keeps the smaller part. Handing over part of what is yours is the core meaning (ab- = away from you). User's phrase lost: 'eine Prognose abgeben' needs a weather map or chart, which attracts text and reads as vorhersagen; it is listed in definition_de.",
+  "contrast_with": [
+    "teilen",
+    "geben",
+    "übergeben"
+  ],
+  "image_prompt": "on a wooden park bench a girl about eight years old in a yellow dress holds out a big piece of a plain unwrapped dark chocolate bar to her little brother about five, who sits beside her with teary eyes and starts to smile as he reaches for it, in her other hand she keeps only a small piece, sunny park with green trees behind, side view showing both faces",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "on a park bench a sad little boy watches his sister eat chocolate; she breaks the bar, holds out the bigger piece to him and he takes it and smiles; static side camera",
+  "tags": [
+    "Familie",
+    "Kinder",
+    "jdm. etw. abgeben",
+    "eine Prognose abgeben"
+  ]
+}

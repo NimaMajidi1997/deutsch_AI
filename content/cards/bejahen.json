@@ -1,0 +1,31 @@
+{
+  "lemma": "bejahen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "bejaht",
+    "praeteritum": "bejahte",
+    "perfekt": "hat bejaht"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) bejahen (eine Frage); etw. bejahen = gutheißen",
+  "meaning_en": "to answer yes to, to affirm; to approve of",
+  "definition_de": "auf eine Frage mit Ja antworten (Er bejahte die Frage.); auch: etwas gut finden und unterstützen (das Leben, eine Entscheidung bejahen). Gegenteil: verneinen.",
+  "example_de": "Als er sie fragte, ob sie ihn heiraten wolle, bejahte sie sofort.",
+  "example_en": "When he asked her whether she wanted to marry him, she said yes at once.",
+  "visual_idea": "Collocation 'eine Frage bejahen': a marriage proposal on a lake jetty at sunset, the man kneels with an open ring box and the woman nods with both hands at her mouth and tears of joy. The proposal is the most famous yes-question there is, so 'answer with yes' is instantly clear. Rejected: a patient nodding to a doctor (a nod is barely visible in a still) and a vote with raised hands (reads as abstimmen).",
+  "contrast_with": [
+    "verneinen",
+    "zustimmen",
+    "antworten"
+  ],
+  "image_prompt": "on a wooden jetty by a lake at sunset a young man kneels on one knee and holds up an open small ring box with a ring, the young woman in front of him nods happily with both hands pressed to her mouth and tears of joy in her eyes, warm golden light on the water, side view showing both faces",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "on a lake jetty at sunset a man kneels and holds up an open ring box; the woman presses her hands to her mouth and nods several times, he stands up and they hug; static side camera",
+  "tags": [
+    "Liebe",
+    "Familie",
+    "eine Frage bejahen"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "lemma": "unterstützen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "unterstützt",
+    "praeteritum": "unterstützte",
+    "perfekt": "hat unterstützt"
+  },
+  "separable": false,
+  "rektion": "jdn. (Akk.) bei etw. (Dat.) unterstützen; jdn. finanziell unterstützen; etw. unterstützen (einen Vorschlag)",
+  "meaning_en": "to support, to help",
+  "definition_de": "jemandem helfen, damit er etwas schafft (jdn. beim Lernen unterstützen; die Eltern unterstützen ihn finanziell); auch: für etwas sein (einen Vorschlag unterstützen). Die trennbare Form (únterstützen: etwas darunterstellen) ist sehr selten.",
+  "example_de": "Am Anfang hat mein Vater mich beim Fahrradfahren unterstützt und hinten den Sattel festgehalten.",
+  "example_en": "At first my father supported me when I was learning to ride a bike and held the saddle from behind.",
+  "visual_idea": "Collocation 'jdn. bei etw. unterstützen': a father runs bent beside his little daughter's bike and holds the back of the saddle while she rides, concentrated and happy. Help that lets someone do it themselves is exactly 'unterstützen', and it is a warm childhood memory. Rejected: friends propping up an injured hiker (that is 'stützen') and a volunteer helping with forms (paper attracts fake text).",
+  "contrast_with": [
+    "helfen",
+    "stützen",
+    "fördern"
+  ],
+  "image_prompt": "a girl about six years old with a red helmet rides a small blue bicycle along a sunny park path, wobbling a little, her face concentrated and happy, her father in a green t-shirt runs bent forward beside her and holds the back of the saddle with one hand, his other arm ready to catch her, green trees and lawn, warm afternoon light, side view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a father runs beside his little daughter on a small bike and holds the back of the saddle while she pedals along a park path; she gets steadier, he lets go and she rides on alone, smiling; camera tracks slowly from the side",
+  "tags": [
+    "Familie",
+    "Kindheit",
+    "jdn. bei etw. unterstützen"
+  ]
+}

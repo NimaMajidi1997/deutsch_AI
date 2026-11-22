@@ -1,0 +1,33 @@
+{
+  "lemma": "überwiegen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "überwiegt",
+    "praeteritum": "überwog",
+    "perfekt": "hat überwogen"
+  },
+  "separable": false,
+  "stress": "überwíegen",
+  "rektion": "(intransitiv) die Vorteile überwiegen; etw. (Akk.) überwiegen (Die Vorteile überwiegen die Nachteile.)",
+  "meaning_en": "to predominate, to be in the majority; to outweigh",
+  "definition_de": "mehr oder stärker sein als das andere (In der Klasse überwiegen die Mädchen. Die Vorteile überwiegen.). Die trennbare Form (überwiegen = zu schwer sein) ist sehr selten.",
+  "example_de": "In unserem Deutschkurs überwiegen die Frauen: Wir sind zwölf Frauen und nur drei Männer.",
+  "example_en": "Women are in the majority in our German course: there are twelve women and only three men.",
+  "visual_idea": "Collocation 'X überwiegen' (be the majority): a German course in a U-shape of tables with twelve women and only three men. The visible majority makes the meaning instant, and the setting is the learner's own world; the essay phrase 'die Vorteile überwiegen' is in definition_de. Rejected: a balance scale of pros and cons (symbolic, needs labels) and 'im Süden überwiegt der Sonnenschein' (a sunny sky with one cloud is unclear).",
+  "contrast_with": [
+    "vorherrschen",
+    "die Mehrheit sein",
+    "wiegen"
+  ],
+  "image_prompt": "a bright classroom in a language school, tables arranged in a U-shape, twelve women of different ages and origins sit around the tables and only three men among them, all smiling and talking, notebooks closed on the tables, large windows with daylight, plants on the window sill, wide view from the front of the room showing every face",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "in a language course classroom twelve women and three men sit at tables in a U-shape and talk and laugh; the camera slowly pans along the row of faces",
+  "tags": [
+    "Schule & Uni",
+    "Deutschkurs",
+    "X überwiegen",
+    "die Vorteile überwiegen"
+  ]
+}

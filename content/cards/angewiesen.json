@@ -1,0 +1,33 @@
+{
+  "lemma": "angewiesen sein",
+  "type": "adjective",
+  "level": "B2",
+  "forms": {
+    "praesens": "ist angewiesen",
+    "praeteritum": "war angewiesen",
+    "perfekt": "ist angewiesen gewesen"
+  },
+  "separable": false,
+  "rektion": "auf jdn./etw. (Akk.) angewiesen sein",
+  "meaning_en": "to depend on, to rely on",
+  "definition_de": "jemanden oder etwas unbedingt brauchen, weil man es allein nicht schafft (auf Hilfe, auf Arbeitskräfte aus dem Ausland angewiesen sein). Partizip von anweisen, in dieser Bedeutung aber ein festes Adjektiv.",
+  "example_de": "Frisch geschlüpfte Vögel sind in den ersten Wochen völlig auf ihre Eltern angewiesen.",
+  "example_en": "Newly hatched birds depend completely on their parents during the first weeks.",
+  "user_example_de": "Überalternde Gesellschaften sind auf Arbeitskräfte aus dem Ausland angewiesen.",
+  "visual_idea": "Collocation 'auf jdn. angewiesen sein': four almost naked baby birds stretch their wide-open beaks up out of the nest while the parent bird arrives with a worm. Helpless chicks are the clearest picture of total dependence, and memorable. User's sentence lost: 'überalternde Gesellschaft' and 'Arbeitskräfte aus dem Ausland' can't be shown in one frame (a care-home scene reads as pflegen/helfen); 'Gesellschaften' was added because the noun was missing.",
+  "contrast_with": [
+    "abhängig sein",
+    "brauchen",
+    "anweisen"
+  ],
+  "image_prompt": "close-up of a small nest of twigs in a hedge, four tiny newly hatched baby birds with almost no feathers stretch their necks up with their bright yellow beaks wide open, the parent bird, a brown sparrow, sits on the edge of the nest with a worm in its beak, green leaves around, soft morning light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "four baby birds in a nest stretch up with wide-open beaks; the parent sparrow lands on the edge of the nest and puts a worm into one beak, then flies away again; static close-up",
+  "tags": [
+    "Natur",
+    "Tiere",
+    "auf jdn. angewiesen sein",
+    "Migration"
+  ]
+}

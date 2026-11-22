@@ -1,0 +1,32 @@
+{
+  "lemma": "zurückkehren",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "kehrt zurück",
+    "praeteritum": "kehrte zurück",
+    "perfekt": "ist zurückgekehrt"
+  },
+  "separable": true,
+  "rektion": "(aus/von etw.) zurückkehren; nach Hause / in die Heimat (Akk.) / zu jdm. zurückkehren",
+  "meaning_en": "to return, to come back",
+  "definition_de": "wieder an den Ort kommen, an dem man vorher war (aus dem Urlaub, in die Heimat zurückkehren); gehobener als zurückkommen.",
+  "example_de": "Nach dreißig Jahren in Deutschland ist mein Großvater in sein Heimatdorf in Sizilien zurückgekehrt.",
+  "example_en": "After thirty years in Germany, my grandfather returned to his home village in Sicily.",
+  "visual_idea": "Collocation 'in die Heimat zurückkehren' (central in migration texts): an old man with a worn suitcase stands at the gate of his childhood stone house in a Sicilian village, moved to tears, and his old sister opens her arms in the doorway. Old suitcase + emotional reunion at the old house show 'back home after a long time', not just arriving. Rejected: storks returning to their nest (reads as landen) and coming back from holiday (too weak).",
+  "contrast_with": [
+    "zurückkommen",
+    "ankommen",
+    "zurückgehen"
+  ],
+  "image_prompt": "an old man with grey hair and a grey moustache, in a brown jacket, holds a worn old brown leather suitcase and stands at the open iron gate of a small sunlit stone house in a narrow Sicilian village lane, his face moved with tears of joy, in the doorway an old woman in a black dress opens her arms wide to welcome him, a lemon tree and bougainvillea by the wall, warm evening light",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "an old man with a worn brown suitcase stops at the gate of a stone house in a Sicilian village and looks at it with emotion; an old woman in a black dress comes out of the door with open arms and they embrace; static camera",
+  "tags": [
+    "Migration",
+    "Reisen",
+    "in die Heimat zurückkehren",
+    "Familie"
+  ]
+}

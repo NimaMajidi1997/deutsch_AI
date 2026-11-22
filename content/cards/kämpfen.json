@@ -1,0 +1,33 @@
+{
+  "lemma": "kämpfen",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "kämpft",
+    "praeteritum": "kämpfte",
+    "perfekt": "hat gekämpft"
+  },
+  "separable": false,
+  "rektion": "mit etw. (Dat.) zu kämpfen haben; gegen/für jdn./etw. (Akk.) kämpfen; um etw. (Akk.) kämpfen",
+  "meaning_en": "to fight, to struggle; mit etw. zu kämpfen haben: to struggle with",
+  "definition_de": "sich mit aller Kraft gegen etwas wehren oder für etwas einsetzen (für seine Rechte kämpfen); mit etwas zu kämpfen haben: Schwierigkeiten mit etwas haben (mit Vorurteilen, mit dem Wetter zu kämpfen haben).",
+  "example_de": "Auf dem Heimweg hatte die Radfahrerin mit starkem Gegenwind und heftigem Regen zu kämpfen.",
+  "example_en": "On the way home the cyclist struggled with a strong headwind and heavy rain.",
+  "user_example_de": "Viele Migranten haben auch mit Vorurteilen zu kämpfen.",
+  "visual_idea": "Collocation 'mit etw. zu kämpfen haben' (the same pattern as the user's sentence): a cyclist in a yellow rain jacket rides toward the camera, bent far forward with a strained face, rain flying sideways, trees bent by the wind. Every bit of effort is visible. User's sentence lost: prejudice is invisible in a still image; its grammar pattern is kept. Rejected also: a boxing match (reads as boxen/schlagen).",
+  "contrast_with": [
+    "streiten",
+    "sich anstrengen",
+    "schlagen"
+  ],
+  "image_prompt": "a woman in a bright yellow rain jacket rides a bicycle toward the camera on a narrow road along a dike in northern Germany, she is bent far forward over the handlebars, pedalling hard with a strained face and squinting eyes, heavy rain blows sideways across the picture, her jacket and scarf flap behind her, a row of trees bent by the strong wind, dark grey sky, front view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a woman in a yellow rain jacket rides slowly toward the camera against a strong headwind, bent forward and pedalling hard, rain blows sideways and her jacket flaps, she hardly moves forward; static front camera",
+  "tags": [
+    "Wetter",
+    "Alltag",
+    "mit etw. zu kämpfen haben",
+    "Migration"
+  ]
+}

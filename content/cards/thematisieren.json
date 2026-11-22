@@ -1,0 +1,31 @@
+{
+  "lemma": "thematisieren",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "thematisiert",
+    "praeteritum": "thematisierte",
+    "perfekt": "hat thematisiert"
+  },
+  "separable": false,
+  "rektion": "etw. (Akk.) thematisieren (ein Problem, die Umweltverschmutzung); mit etw. (Dat.)",
+  "meaning_en": "to address, to make something a topic",
+  "definition_de": "etwas zum Thema machen und darauf aufmerksam machen (Der Film thematisiert Einsamkeit im Alter. Die Lehrerin thematisiert Mobbing im Unterricht.).",
+  "example_de": "Mit ihrem riesigen Wal aus Plastikflaschen thematisiert die Künstlerin die Verschmutzung der Meere.",
+  "example_en": "With her giant whale made of plastic bottles, the artist addresses the pollution of the oceans.",
+  "visual_idea": "Collocation 'ein Problem thematisieren' (typical for art, films, media): a huge whale sculpture made only of plastic bottles stands in a town square, people stop and look, the artist beside it. The artwork makes the problem visible, which is what thematisieren means; whale + bottles cover every key noun. Rejected: a teacher discussing a topic in class (reads as diskutieren) and a film scene (needs context).",
+  "contrast_with": [
+    "ansprechen",
+    "darstellen",
+    "diskutieren"
+  ],
+  "image_prompt": "in a cobbled old-town square in front of colourful historic houses stands a giant whale sculpture about ten metres long, made entirely of hundreds of plain unlabeled clear and pale blue plastic bottles, its mouth open, passers-by stop around it and look at it thoughtfully, a girl points at it, next to the whale stands the artist, a woman in her thirties in paint-stained grey overalls, overcast daylight, wide view",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "passers-by in an old-town square slowly gather around a giant whale sculpture made of plastic bottles, a girl points at it, the artist stands beside it; the camera slowly circles the whale",
+  "tags": [
+    "Kunst",
+    "Umwelt",
+    "ein Problem thematisieren"
+  ]
+}

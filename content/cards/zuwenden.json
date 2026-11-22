@@ -1,0 +1,32 @@
+{
+  "lemma": "sich zuwenden",
+  "type": "verb",
+  "level": "B2",
+  "forms": {
+    "praesens": "wendet sich zu",
+    "praeteritum": "wandte/wendete sich zu",
+    "perfekt": "hat sich zugewandt/zugewendet"
+  },
+  "separable": true,
+  "rektion": "sich jdm./etw. (Dat.) zuwenden: sich einem Thema, einer Frage zuwenden; jdm. etw. (Akk.) zuwenden (Aufmerksamkeit, den Rücken)",
+  "meaning_en": "to turn to (a topic, a person); to turn toward",
+  "definition_de": "sich als Nächstes mit etwas oder jemandem beschäftigen (sich einem neuen Thema zuwenden); wörtlich: sich zu jemandem hindrehen (Sie wandte sich ihrem Sohn zu.). Typisch in Vorträgen und Erörterungen: Wenden wir uns nun … zu.",
+  "example_de": "Wenden wir uns doch nun den positiven Aspekten zu.",
+  "example_en": "Let's now turn to the positive aspects.",
+  "visual_idea": "User's sentence won (the typical B2 phrase in talks and essays: 'Wenden wir uns … zu'): a speaker turns her body away from a dark storm-cloud poster and toward a bright sunny-meadow poster, pointing at it, and the audience turns with her. The turning body shows zu-wenden, the two posters show 'negative → positive Aspekte'. Rejected: a mother putting her phone away and turning to her son (clear, but further from the essay phrase) and sunflowers turning to the sun (less everyday).",
+  "contrast_with": [
+    "sich abwenden",
+    "sich widmen",
+    "umdrehen"
+  ],
+  "image_prompt": "in a bright seminar room a smiling woman in her forties with short dark hair and a blue blazer stands between two large picture posters on easels, she turns away from the left poster, showing only a dark storm cloud with lightning, toward the right poster, showing only a bright sun over a flowering green meadow, her open hand points at the sunny poster, the small audience in front turns their heads with her",
+  "negative_prompt": "text, letters, watermark, signature, caption, blurry, extra fingers, deformed hands, cluttered background, multiple panels",
+  "needs_video": false,
+  "video_prompt": "a woman stands between two picture posters, first looking at the dark storm-cloud poster on the left, then she smiles, turns her body toward the bright sunny-meadow poster on the right and points at it with an open hand, the audience turns their heads with her; static camera",
+  "tags": [
+    "Schule & Uni",
+    "Vortrag",
+    "sich einem Thema zuwenden",
+    "Redemittel"
+  ]
+}
