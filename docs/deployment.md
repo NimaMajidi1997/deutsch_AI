@@ -11,6 +11,9 @@ content/media --scripts/push_media.py (ssh + tar)--> server: /srv/deutschai/medi
   the container at `/app/content/media`. Pages and `app/media/[...path]/route.ts` read it per
   request, so new media shows up without a rebuild or restart.
 - Container listens on `127.0.0.1:8001` only; nginx terminates TLS and proxies the subdomain.
+- **NiFo** (voice teacher, private repo `nifo`) runs on the same domain under `/nifo`. It reads
+  `/srv/deutschai` read-only: `media/`, plus `cards/`, which `deploy.sh` copies out of each new
+  image. Its own setup is in the nifo repo (`docs/deployment.md`).
 - Optimized images (Next converts each PNG to AVIF/WebP on first request, ~1 s each on the
   1-core server) are kept in the Docker volume `deutschai-cache`, so deploys don't reset them.
   `docker volume rm deutschai-cache` (with the container stopped) clears it.
@@ -31,8 +34,9 @@ lives on the PC and the server).
    `ssh-keyscan <server-ip>`. The registry login uses the built-in `GITHUB_TOKEN`.
    After the first run: Packages → deutschai → Package settings → visibility **Public**, then
    re-run the deploy job (the server pulls without credentials).
-2. **Server**: `sudo mkdir -p /srv/deutschai/media && sudo chown nima: /srv/deutschai/media`, then
-   run the first media upload.
+2. **Server**: `sudo mkdir -p /srv/deutschai/media && sudo chown -R nima: /srv/deutschai`, then
+   run the first media upload. (`deploy.sh` writes `/srv/deutschai/cards`, so `nima` must own
+   `/srv/deutschai` itself, not only `media/`.)
 3. **DNS**: A record `deutschai` → server IP.
 4. **nginx**: server block for `deutschai.nimadevops.de` with `proxy_pass http://127.0.0.1:8001;`
    (copy the nimadevops.de block), then `sudo certbot --nginx -d deutschai.nimadevops.de` (or

@@ -12,6 +12,18 @@ PORT=8001                        # nginx proxies deutschai.nimadevops.de here
 echo "📥 Pulling $IMAGE..."
 docker pull "$IMAGE"
 
+# NiFo (deutschai.nimadevops.de/nifo, private repo) reads the cards from here. It mounts all of
+# /srv/deutschai, so swapping the folder is safe while it runs.
+CARDS_DIR=/srv/deutschai/cards
+echo "🃏 Copying cards to $CARDS_DIR..."
+tmp=$(docker create "$IMAGE")
+rm -rf "$CARDS_DIR.new" "$CARDS_DIR.old"
+docker cp "$tmp":/app/content/cards "$CARDS_DIR.new"
+docker rm "$tmp" >/dev/null
+if [ -d "$CARDS_DIR" ]; then mv "$CARDS_DIR" "$CARDS_DIR.old"; fi
+mv "$CARDS_DIR.new" "$CARDS_DIR"
+rm -rf "$CARDS_DIR.old"
+
 echo "🔄 Replacing container..."
 mkdir -p "$MEDIA_DIR"
 docker rm -f "$CONTAINER_NAME" || true
