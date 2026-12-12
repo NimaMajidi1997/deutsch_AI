@@ -209,6 +209,25 @@ figure {
 .site-head nav a:hover {
   color: var(--ink);
 }
+.site-head nav {
+  align-items: center;
+}
+/* Link to NiFo (voice teacher, /nifo) with her avatar */
+.nifo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.nifo-link img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 1.5px var(--slate);
+}
+.nifo-link:hover img {
+  box-shadow: 0 0 0 1.5px var(--ink);
+}
 
 .site-foot {
   max-width: 1440px;

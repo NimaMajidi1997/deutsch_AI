@@ -34,7 +34,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/#entdecken">Alle Verben</Link>
             <Link href="/kino">Diashow</Link>
             {/* NiFo is a separate app behind the same domain (nginx), so a plain <a>, not <Link>. */}
-            <a href="/nifo" title="Sprechen üben mit NiFo, der KI-Lehrerin (Anmeldung nötig)">
+            <a href="/nifo" className="nifo-link" title="Sprechen üben mit NiFo, der KI-Lehrerin (Anmeldung nötig)">
+              {/* eslint-disable-next-line @next/next/no-img-element -- NiFo's own avatar, served by NiFo */}
+              <img src="/nifo/avatar/thumb.jpg" alt="" width={26} height={26} />
               NiFo
             </a>
           </nav>
