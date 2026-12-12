@@ -33,6 +33,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav aria-label="Hauptnavigation">
             <Link href="/#entdecken">Alle Verben</Link>
             <Link href="/kino">Diashow</Link>
+            {/* NiFo is a separate app behind the same domain (nginx), so a plain <a>, not <Link>. */}
+            <a href="/nifo" title="Sprechen üben mit NiFo, der KI-Lehrerin (Anmeldung nötig)">
+              NiFo
+            </a>
           </nav>
         </header>
         {children}
