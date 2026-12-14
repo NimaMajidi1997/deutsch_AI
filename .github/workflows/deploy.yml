@@ -44,6 +44,9 @@ jobs:
           context: .
           file: Dockerfile
           push: true
+          # A repository variable, not a secret: the ID is public in every page anyway.
+          build-args: |
+            NEXT_PUBLIC_GA_ID=${{ vars.NEXT_PUBLIC_GA_ID }}
           tags: |
             ${{ env.IMAGE }}:latest
             ${{ env.IMAGE }}:${{ github.sha }}

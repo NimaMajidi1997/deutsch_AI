@@ -8,6 +8,9 @@ COPY web/package.json web/package-lock.json ./
 RUN npm ci
 COPY web/ ./
 COPY content/cards ../content/cards
+# Google Analytics ID, inlined into the client bundle at build time. Empty = no tracking.
+ARG NEXT_PUBLIC_GA_ID=""
+ENV NEXT_PUBLIC_GA_ID=$NEXT_PUBLIC_GA_ID
 RUN mkdir -p public && npm run build
 
 # Stage 2: runtime

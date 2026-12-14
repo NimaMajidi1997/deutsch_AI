@@ -34,6 +34,8 @@ lives on the PC and the server).
    `ssh-keyscan <server-ip>`. The registry login uses the built-in `GITHUB_TOKEN`.
    After the first run: Packages → deutschai → Package settings → visibility **Public**, then
    re-run the deploy job (the server pulls without credentials).
+   Optional: repository **variable** (Settings → Secrets and variables → Actions → Variables)
+   `NEXT_PUBLIC_GA_ID` = the GA4 measurement ID (`G-…`). Without it the site has no analytics.
 2. **Server**: `sudo mkdir -p /srv/deutschai/media && sudo chown -R nima: /srv/deutschai`, then
    run the first media upload. (`deploy.sh` writes `/srv/deutschai/cards`, so `nima` must own
    `/srv/deutschai` itself, not only `media/`.)

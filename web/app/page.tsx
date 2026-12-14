@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { connection } from "next/server";
 import { Explorer } from "@/components/Explorer";
 import { FeaturedClip } from "@/components/FeaturedClip";
@@ -16,6 +17,8 @@ const REEL = [
   "überziehen_trennbar",
   "durchschauen_trennbar",
 ];
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default async function Home() {
   await connection(); // media is read at request time, see lib/cards.ts
