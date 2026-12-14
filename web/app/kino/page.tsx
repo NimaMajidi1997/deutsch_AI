@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Kino } from "@/components/Kino";
 import { getVerbs } from "@/lib/cards";
 
-export const metadata: Metadata = { title: "Diashow" };
+// ?ids=… only picks the slides, so every variant points at plain /kino.
+export const metadata: Metadata = { title: "Diashow", alternates: { canonical: "/kino" } };
 
 export default async function KinoPage({ searchParams }: PageProps<"/kino">) {
   const { ids } = await searchParams;

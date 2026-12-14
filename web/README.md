@@ -30,3 +30,10 @@ verb parts are marked and joined by a bracket (Satzklammer).
   then the ones watched longest ago (a card counts as seen once its sentence was shown).
 
 Bookmarks, settings and Kino's seen list live in `localStorage`. No backend.
+
+## Search and analytics
+- `/robots.txt` and `/sitemap.xml` come from `app/robots.ts` and `app/sitemap.ts` (start page,
+  `/kino` and one URL per card). Every page sets its own canonical URL; `lib/site.ts` holds the origin.
+- Google Analytics loads only in production builds with `NEXT_PUBLIC_GA_ID` set (see
+  `docs/deployment.md`), so `npm run dev` is never tracked.
+- To keep your own visits out: open `/?ga-optout=1` once per browser (`/?ga-optout=0` undoes it).

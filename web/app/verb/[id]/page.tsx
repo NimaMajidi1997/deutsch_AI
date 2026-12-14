@@ -13,6 +13,7 @@ import { VerbStrip } from "@/components/VerbStrip";
 import { getVerb, getVerbs } from "@/lib/cards";
 import { fold } from "@/lib/grammar";
 import { collocations, PREFIX_NOTES, WORLDS } from "@/lib/taxonomy";
+import { verbPath } from "@/lib/site";
 import type { Verb } from "@/lib/types";
 
 export async function generateMetadata({ params }: PageProps<"/verb/[id]">): Promise<Metadata> {
@@ -21,11 +22,12 @@ export async function generateMetadata({ params }: PageProps<"/verb/[id]">): Pro
   return {
     title: v.lemma,
     description: `${v.lemma}: ${v.meaning_en}. ${v.example_de}`,
+    alternates: { canonical: verbPath(v.id) },
     openGraph: v.media.card ? { images: [v.media.card] } : undefined,
   };
 }
 
-const href = (v: Verb) => `/verb/${encodeURIComponent(v.id)}`;
+const href = (v: Verb) => verbPath(v.id);
 
 /** "umfáhren (um etw. herumfahren)" → the card it names, if there is one. */
 function findContrast(item: string, all: Verb[], self: Verb): Verb | undefined {
